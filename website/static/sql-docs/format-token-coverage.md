@@ -2,7 +2,7 @@
 
 Reference: [PostgreSQL 16 Data Type Formatting Functions](https://www.postgresql.org/docs/16/functions-formatting.html) (Table 9.25) and [Date/Time Functions](https://www.postgresql.org/docs/16/functions-datetime.html) (Table 9.33).
 
-## `to_char` tokens (22/58 TDS PASS, 25/58 Relation PASS, 25/58 Grammar PASS)
+## `to_char` tokens (25/58 TDS PASS, 25/58 Relation PASS, 25/58 Grammar PASS)
 
 | Token | TDS | Relation | Grammar | Test(s) |
 |---|---|---|---|---|
@@ -20,9 +20,9 @@ Reference: [PostgreSQL 16 Data Type Formatting Functions](https://www.postgresql
 | `PM` | ERROR | ERROR | ERROR | to_char_token__PM |
 | `Y,YYY` | ERROR | ERROR | ERROR | to_char_token__Y_YYY |
 | `YYYY` | PASS | PASS | PASS | to_char_token__YYYY |
-| `YYY` | FAIL | PASS | PASS | to_char_token__YYY |
-| `YY` | ERROR | PASS | PASS | to_char_token__YY |
-| `Y` | ERROR | PASS | PASS | to_char_token__Y |
+| `YYY` | PASS | PASS | PASS | to_char_token__YYY |
+| `YY` | PASS | PASS | PASS | to_char_token__YY |
+| `Y` | PASS | PASS | PASS | to_char_token__Y |
 | `IYYY` | ERROR | ERROR | ERROR | to_char_token__IYYY |
 | `IY` | ERROR | ERROR | ERROR | to_char_token__IY |
 | `I` | ERROR | ERROR | ERROR | to_char_token__I |

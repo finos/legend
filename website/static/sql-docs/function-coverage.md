@@ -14802,7 +14802,7 @@ SELECT JSON_BUILD_OBJECT() AS result FROM func('e2e::rel_json_data__Relation_1_'
 ```
 
 **Error:**
-> ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/execution/execute, status=500): PureExecutionException: Execution error at (resource:/core_relational/relational/pureToSQLQuery/pureToSQLQuery.pure line:11588 column:65), "The system is trying to get an element at offset 0 where the collection is of size 0"
+> ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/execution/execute, status=500): PureExecutionException: Execution error at (resource:/core_relational/relational/pureToSQLQuery/pureToSQLQuery.pure line:11589 column:65), "The system is trying to get an element at offset 0 where the collection is of size 0"
 
 
 <br>
@@ -15523,7 +15523,7 @@ SELECT g.val AS result FROM GENERATE_SERIES(1::bigint, 5::bigint) AS g(val) ORDE
 ```
 
 **Error:**
-> ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/execution/execute, status=500): PureAssertFailException: Assert failure at (resource:/core_external_language_java/generation/expressionGeneration.pure line:321 column:10), "eval_Function_1__V_m_ is prohibited!"
+> ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/execution/execute, status=500): PureAssertFailException: Assert failure at (resource:/core_external_language_java/generation/expressionGeneration.pure line:330 column:10), "eval_Function_1__V_m_ is prohibited!"
 
 
 <br>
@@ -15543,7 +15543,7 @@ SELECT g.val AS result FROM GENERATE_SERIES(1::bigint, 10::bigint, 2::bigint) AS
 ```
 
 **Error:**
-> ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/execution/execute, status=500): PureAssertFailException: Assert failure at (resource:/core_external_language_java/generation/expressionGeneration.pure line:321 column:10), "eval_Function_1__V_m_ is prohibited!"
+> ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/execution/execute, status=500): PureAssertFailException: Assert failure at (resource:/core_external_language_java/generation/expressionGeneration.pure line:330 column:10), "eval_Function_1__V_m_ is prohibited!"
 
 
 <br>
@@ -15563,7 +15563,7 @@ SELECT g.val AS result FROM GENERATE_SERIES(1, 5) AS g(val) ORDER BY 1
 ```
 
 **Error:**
-> ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/execution/execute, status=500): PureAssertFailException: Assert failure at (resource:/core_external_language_java/generation/expressionGeneration.pure line:321 column:10), "eval_Function_1__V_m_ is prohibited!"
+> ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/execution/execute, status=500): PureAssertFailException: Assert failure at (resource:/core_external_language_java/generation/expressionGeneration.pure line:330 column:10), "eval_Function_1__V_m_ is prohibited!"
 
 
 <br>
@@ -15583,7 +15583,7 @@ SELECT g.val AS result FROM GENERATE_SERIES(5, 1) AS g(val) ORDER BY 1
 ```
 
 **Error:**
-> ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/execution/execute, status=500): PureAssertFailException: Assert failure at (resource:/core_external_language_java/generation/expressionGeneration.pure line:321 column:10), "eval_Function_1__V_m_ is prohibited!"
+> ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/execution/execute, status=500): PureAssertFailException: Assert failure at (resource:/core_external_language_java/generation/expressionGeneration.pure line:330 column:10), "eval_Function_1__V_m_ is prohibited!"
 
 
 <br>
@@ -15603,7 +15603,7 @@ SELECT g.val AS result FROM GENERATE_SERIES(1, 1) AS g(val) ORDER BY 1
 ```
 
 **Error:**
-> ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/execution/execute, status=500): PureAssertFailException: Assert failure at (resource:/core_external_language_java/generation/expressionGeneration.pure line:321 column:10), "eval_Function_1__V_m_ is prohibited!"
+> ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/execution/execute, status=500): PureAssertFailException: Assert failure at (resource:/core_external_language_java/generation/expressionGeneration.pure line:330 column:10), "eval_Function_1__V_m_ is prohibited!"
 
 
 <br>
@@ -15623,7 +15623,7 @@ SELECT g.result FROM GENERATE_SERIES(1, 3) AS g(result) ORDER BY 1
 ```
 
 **Error:**
-> ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/execution/execute, status=500): PureAssertFailException: Assert failure at (resource:/core_external_language_java/generation/expressionGeneration.pure line:321 column:10), "eval_Function_1__V_m_ is prohibited!"
+> ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/execution/execute, status=500): PureAssertFailException: Assert failure at (resource:/core_external_language_java/generation/expressionGeneration.pure line:330 column:10), "eval_Function_1__V_m_ is prohibited!"
 
 
 <br>
@@ -15643,7 +15643,7 @@ SELECT g.val AS result FROM GENERATE_SERIES(0, 20, 5) AS g(val) ORDER BY 1
 ```
 
 **Error:**
-> ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/execution/execute, status=500): PureAssertFailException: Assert failure at (resource:/core_external_language_java/generation/expressionGeneration.pure line:321 column:10), "eval_Function_1__V_m_ is prohibited!"
+> ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/execution/execute, status=500): PureAssertFailException: Assert failure at (resource:/core_external_language_java/generation/expressionGeneration.pure line:330 column:10), "eval_Function_1__V_m_ is prohibited!"
 
 
 <br>
@@ -15663,7 +15663,7 @@ SELECT g.val AS result FROM GENERATE_SERIES(5, 1, -1) AS g(val) ORDER BY 1
 ```
 
 **Error:**
-> ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/execution/execute, status=500): PureAssertFailException: Assert failure at (resource:/core_external_language_java/generation/expressionGeneration.pure line:321 column:10), "eval_Function_1__V_m_ is prohibited!"
+> ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/execution/execute, status=500): PureAssertFailException: Assert failure at (resource:/core_external_language_java/generation/expressionGeneration.pure line:330 column:10), "eval_Function_1__V_m_ is prohibited!"
 
 
 <br>

@@ -1,9 +1,9 @@
 {
   "summary" : {
     "tds" : {
-      "pass" : 932,
-      "fail" : 42,
-      "error" : 1227,
+      "pass" : 935,
+      "fail" : 41,
+      "error" : 1225,
       "skip" : 62,
       "bug" : 88,
       "total" : 2351
@@ -7866,7 +7866,7 @@
     "rewrittenSql" : "SELECT JSON_BUILD_OBJECT() AS result FROM func('e2e::rel_json_data__Relation_1_') WHERE id = 1",
     "generatedSql" : null,
     "generatedLambda" : null,
-    "error" : "ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/execution/execute, status=500): PureExecutionException: Execution error at (resource:/core_relational/relational/pureToSQLQuery/pureToSQLQuery.pure line:11588 column:65), \"The system is trying to get an element at offset 0 where the collection is of size 0\"",
+    "error" : "ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/execution/execute, status=500): PureExecutionException: Execution error at (resource:/core_relational/relational/pureToSQLQuery/pureToSQLQuery.pure line:11589 column:65), \"The system is trying to get an element at offset 0 where the collection is of size 0\"",
     "diffs" : null
   }, {
     "id" : "json_build_object__variadic__from_column",
@@ -14356,7 +14356,7 @@
     "rewrittenSql" : "SELECT g.val AS result FROM GENERATE_SERIES(1::bigint, 5::bigint) AS g(val) ORDER BY 1",
     "generatedSql" : null,
     "generatedLambda" : null,
-    "error" : "ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/execution/execute, status=500): PureAssertFailException: Assert failure at (resource:/core_external_language_java/generation/expressionGeneration.pure line:321 column:10), \"eval_Function_1__V_m_ is prohibited!\"",
+    "error" : "ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/execution/execute, status=500): PureAssertFailException: Assert failure at (resource:/core_external_language_java/generation/expressionGeneration.pure line:330 column:10), \"eval_Function_1__V_m_ is prohibited!\"",
     "diffs" : null
   }, {
     "id" : "generate_series__big_big_big__from_table",
@@ -14389,7 +14389,7 @@
     "rewrittenSql" : "SELECT g.val AS result FROM GENERATE_SERIES(1::bigint, 10::bigint, 2::bigint) AS g(val) ORDER BY 1",
     "generatedSql" : null,
     "generatedLambda" : null,
-    "error" : "ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/execution/execute, status=500): PureAssertFailException: Assert failure at (resource:/core_external_language_java/generation/expressionGeneration.pure line:321 column:10), \"eval_Function_1__V_m_ is prohibited!\"",
+    "error" : "ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/execution/execute, status=500): PureAssertFailException: Assert failure at (resource:/core_external_language_java/generation/expressionGeneration.pure line:330 column:10), \"eval_Function_1__V_m_ is prohibited!\"",
     "diffs" : null
   }, {
     "id" : "generate_series__int_int__from_table",
@@ -14422,7 +14422,7 @@
     "rewrittenSql" : "SELECT g.val AS result FROM GENERATE_SERIES(1, 5) AS g(val) ORDER BY 1",
     "generatedSql" : null,
     "generatedLambda" : null,
-    "error" : "ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/execution/execute, status=500): PureAssertFailException: Assert failure at (resource:/core_external_language_java/generation/expressionGeneration.pure line:321 column:10), \"eval_Function_1__V_m_ is prohibited!\"",
+    "error" : "ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/execution/execute, status=500): PureAssertFailException: Assert failure at (resource:/core_external_language_java/generation/expressionGeneration.pure line:330 column:10), \"eval_Function_1__V_m_ is prohibited!\"",
     "diffs" : null
   }, {
     "id" : "generate_series__int_int_int__from_table",
@@ -14455,7 +14455,7 @@
     "rewrittenSql" : "SELECT g.val AS result FROM GENERATE_SERIES(0, 20, 5) AS g(val) ORDER BY 1",
     "generatedSql" : null,
     "generatedLambda" : null,
-    "error" : "ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/execution/execute, status=500): PureAssertFailException: Assert failure at (resource:/core_external_language_java/generation/expressionGeneration.pure line:321 column:10), \"eval_Function_1__V_m_ is prohibited!\"",
+    "error" : "ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/execution/execute, status=500): PureAssertFailException: Assert failure at (resource:/core_external_language_java/generation/expressionGeneration.pure line:330 column:10), \"eval_Function_1__V_m_ is prohibited!\"",
     "diffs" : null
   }, {
     "id" : "generate_series__num_num__from_table",
@@ -14653,7 +14653,7 @@
     "rewrittenSql" : "SELECT g.val AS result FROM GENERATE_SERIES(5, 1) AS g(val) ORDER BY 1",
     "generatedSql" : null,
     "generatedLambda" : null,
-    "error" : "ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/execution/execute, status=500): PureAssertFailException: Assert failure at (resource:/core_external_language_java/generation/expressionGeneration.pure line:321 column:10), \"eval_Function_1__V_m_ is prohibited!\"",
+    "error" : "ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/execution/execute, status=500): PureAssertFailException: Assert failure at (resource:/core_external_language_java/generation/expressionGeneration.pure line:330 column:10), \"eval_Function_1__V_m_ is prohibited!\"",
     "diffs" : null
   }, {
     "id" : "generate_series_negative_step",
@@ -14686,7 +14686,7 @@
     "rewrittenSql" : "SELECT g.val AS result FROM GENERATE_SERIES(5, 1, -1) AS g(val) ORDER BY 1",
     "generatedSql" : null,
     "generatedLambda" : null,
-    "error" : "ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/execution/execute, status=500): PureAssertFailException: Assert failure at (resource:/core_external_language_java/generation/expressionGeneration.pure line:321 column:10), \"eval_Function_1__V_m_ is prohibited!\"",
+    "error" : "ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/execution/execute, status=500): PureAssertFailException: Assert failure at (resource:/core_external_language_java/generation/expressionGeneration.pure line:330 column:10), \"eval_Function_1__V_m_ is prohibited!\"",
     "diffs" : null
   }, {
     "id" : "generate_series_single_value",
@@ -14719,7 +14719,7 @@
     "rewrittenSql" : "SELECT g.val AS result FROM GENERATE_SERIES(1, 1) AS g(val) ORDER BY 1",
     "generatedSql" : null,
     "generatedLambda" : null,
-    "error" : "ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/execution/execute, status=500): PureAssertFailException: Assert failure at (resource:/core_external_language_java/generation/expressionGeneration.pure line:321 column:10), \"eval_Function_1__V_m_ is prohibited!\"",
+    "error" : "ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/execution/execute, status=500): PureAssertFailException: Assert failure at (resource:/core_external_language_java/generation/expressionGeneration.pure line:330 column:10), \"eval_Function_1__V_m_ is prohibited!\"",
     "diffs" : null
   }, {
     "id" : "generate_series_in_from",
@@ -14752,7 +14752,7 @@
     "rewrittenSql" : "SELECT g.result FROM GENERATE_SERIES(1, 3) AS g(result) ORDER BY 1",
     "generatedSql" : null,
     "generatedLambda" : null,
-    "error" : "ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/execution/execute, status=500): PureAssertFailException: Assert failure at (resource:/core_external_language_java/generation/expressionGeneration.pure line:321 column:10), \"eval_Function_1__V_m_ is prohibited!\"",
+    "error" : "ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/execution/execute, status=500): PureAssertFailException: Assert failure at (resource:/core_external_language_java/generation/expressionGeneration.pure line:330 column:10), \"eval_Function_1__V_m_ is prohibited!\"",
     "diffs" : null
   }, {
     "id" : "generate_series_cross_join",
@@ -18008,7 +18008,7 @@
     "rewrittenSql" : "SELECT INTERVAL '1 day' + INTERVAL '2 hours' AS result FROM func('e2e::tds_dates') WHERE id = 1",
     "generatedSql" : null,
     "generatedLambda" : null,
-    "error" : "Execution error at (resource:/core_external_query_sql/binding/fromPure/fromPure.pure line:5436 column:13), \"Match failure: IntervalLiteralWrapperObject instanceOf IntervalLiteralWrapper\"",
+    "error" : "Execution error at (resource:/core_external_query_sql/binding/fromPure/fromPure.pure line:5485 column:13), \"Match failure: IntervalLiteralWrapperObject instanceOf IntervalLiteralWrapper\"",
     "diffs" : null
   }, {
     "id" : "op_add__interval_plus_interval",
@@ -18019,7 +18019,7 @@
     "rewrittenSql" : "SELECT INTERVAL '1 day' + INTERVAL '2 hours' AS result FROM func('e2e::rel_dates') WHERE id = 1",
     "generatedSql" : null,
     "generatedLambda" : null,
-    "error" : "Execution error at (resource:/core_external_query_sql/binding/fromPure/fromPure.pure line:5436 column:13), \"Match failure: IntervalLiteralWrapperObject instanceOf IntervalLiteralWrapper\"",
+    "error" : "Execution error at (resource:/core_external_query_sql/binding/fromPure/fromPure.pure line:5485 column:13), \"Match failure: IntervalLiteralWrapperObject instanceOf IntervalLiteralWrapper\"",
     "diffs" : null
   }, {
     "id" : "op_add__interval_plus_interval",
@@ -18030,7 +18030,7 @@
     "rewrittenSql" : "SELECT INTERVAL '1 day' + INTERVAL '2 hours' AS result FROM func('e2e::rel_dates__Relation_1_') WHERE id = 1",
     "generatedSql" : null,
     "generatedLambda" : null,
-    "error" : "ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/compilation/lambdaRelationType, status=400): Execution error at (resource:/core_external_query_sql/binding/fromPure/fromPure.pure line:5436 column:13), \"Match failure: IntervalLiteralWrapperObject instanceOf IntervalLiteralWrapper\"",
+    "error" : "ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/compilation/lambdaRelationType, status=400): Execution error at (resource:/core_external_query_sql/binding/fromPure/fromPure.pure line:5485 column:13), \"Match failure: IntervalLiteralWrapperObject instanceOf IntervalLiteralWrapper\"",
     "diffs" : null
   }, {
     "id" : "op_add__interval_plus_time",
@@ -18338,7 +18338,7 @@
     "rewrittenSql" : "SELECT INTERVAL '1 day' - INTERVAL '2 hours' AS result FROM func('e2e::tds_dates') WHERE id = 1",
     "generatedSql" : null,
     "generatedLambda" : null,
-    "error" : "Execution error at (resource:/core_external_query_sql/binding/fromPure/fromPure.pure line:5436 column:13), \"Match failure: IntervalLiteralWrapperObject instanceOf IntervalLiteralWrapper\"",
+    "error" : "Execution error at (resource:/core_external_query_sql/binding/fromPure/fromPure.pure line:5485 column:13), \"Match failure: IntervalLiteralWrapperObject instanceOf IntervalLiteralWrapper\"",
     "diffs" : null
   }, {
     "id" : "op_sub__interval_minus_interval",
@@ -18349,7 +18349,7 @@
     "rewrittenSql" : "SELECT INTERVAL '1 day' - INTERVAL '2 hours' AS result FROM func('e2e::rel_dates') WHERE id = 1",
     "generatedSql" : null,
     "generatedLambda" : null,
-    "error" : "Execution error at (resource:/core_external_query_sql/binding/fromPure/fromPure.pure line:5436 column:13), \"Match failure: IntervalLiteralWrapperObject instanceOf IntervalLiteralWrapper\"",
+    "error" : "Execution error at (resource:/core_external_query_sql/binding/fromPure/fromPure.pure line:5485 column:13), \"Match failure: IntervalLiteralWrapperObject instanceOf IntervalLiteralWrapper\"",
     "diffs" : null
   }, {
     "id" : "op_sub__interval_minus_interval",
@@ -18360,7 +18360,7 @@
     "rewrittenSql" : "SELECT INTERVAL '1 day' - INTERVAL '2 hours' AS result FROM func('e2e::rel_dates__Relation_1_') WHERE id = 1",
     "generatedSql" : null,
     "generatedLambda" : null,
-    "error" : "ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/compilation/lambdaRelationType, status=400): Execution error at (resource:/core_external_query_sql/binding/fromPure/fromPure.pure line:5436 column:13), \"Match failure: IntervalLiteralWrapperObject instanceOf IntervalLiteralWrapper\"",
+    "error" : "ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/compilation/lambdaRelationType, status=400): Execution error at (resource:/core_external_query_sql/binding/fromPure/fromPure.pure line:5485 column:13), \"Match failure: IntervalLiteralWrapperObject instanceOf IntervalLiteralWrapper\"",
     "diffs" : null
   }, {
     "id" : "op_sub__pg_lsn_minus_pg_lsn",
@@ -21022,7 +21022,7 @@
     "rewrittenSql" : "SELECT ARRAY[1, 2, 3] = ARRAY[1, 2, 3] AS result FROM func('e2e::rel_persons__Relation_1_') WHERE id = 1",
     "generatedSql" : null,
     "generatedLambda" : null,
-    "error" : "ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/execution/execute, status=500): PureAssertFailException: Assert failure at (resource:/core_relational/relational/pureToSQLQuery/pureToSQLQuery.pure line:9868 column:4), \"Left multiplicity error. Please use 'exists' instead of '==' in the expression: [1, 2, 3] == [1, 2, 3]\"",
+    "error" : "ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/execution/execute, status=500): PureAssertFailException: Assert failure at (resource:/core_relational/relational/pureToSQLQuery/pureToSQLQuery.pure line:9869 column:4), \"Left multiplicity error. Please use 'exists' instead of '==' in the expression: [1, 2, 3] == [1, 2, 3]\"",
     "diffs" : null
   }, {
     "id" : "array_neq",
@@ -21044,7 +21044,7 @@
     "rewrittenSql" : "SELECT ARRAY[1, 2, 3] <> ARRAY[4, 5, 6] AS result FROM func('e2e::rel_persons__Relation_1_') WHERE id = 1",
     "generatedSql" : null,
     "generatedLambda" : null,
-    "error" : "ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/execution/execute, status=500): PureAssertFailException: Assert failure at (resource:/core_relational/relational/pureToSQLQuery/pureToSQLQuery.pure line:9868 column:4), \"Left multiplicity error. Please use 'exists' instead of '==' in the expression: [1, 2, 3] == [4, 5, 6]\"",
+    "error" : "ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/execution/execute, status=500): PureAssertFailException: Assert failure at (resource:/core_relational/relational/pureToSQLQuery/pureToSQLQuery.pure line:9869 column:4), \"Left multiplicity error. Please use 'exists' instead of '==' in the expression: [1, 2, 3] == [4, 5, 6]\"",
     "diffs" : null
   }, {
     "id" : "array_lt",
@@ -31167,39 +31167,6 @@
     "error" : "ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/compilation/lambdaRelationType, status=400): Unsupported: Y,YYYY is not supported to_char token",
     "diffs" : null
   }, {
-    "id" : "to_char_token__YYY",
-    "category" : "format_tokens/to_char_tokens",
-    "path" : "TDS",
-    "state" : "FAIL",
-    "sql" : "SELECT to_char(TIMESTAMP '2024-06-15 13:45:22', 'YYY') AS result FROM dates WHERE id = 1",
-    "rewrittenSql" : "SELECT to_char(TIMESTAMP '2024-06-15 13:45:22', 'YYY') AS result FROM func('e2e::tds_dates') WHERE id = 1",
-    "generatedSql" : "select Text'2' as \"result\" from public.dates as \"root\" where \"root\".id = 1",
-    "generatedLambda" : "|e2e::DateRow.all()->meta::pure::tds::project(\n  [\n    meta::pure::tds::col(\n      x: e2e::DateRow[1]|$x.id,\n      'id'\n    ),\n    meta::pure::tds::col(\n      x: e2e::DateRow[1]|$x.d,\n      'd'\n    ),\n    meta::pure::tds::col(\n      x: e2e::DateRow[1]|$x.ts,\n      'ts'\n    ),\n    meta::pure::tds::col(\n      x: e2e::DateRow[1]|$x.tsz,\n      'tsz'\n    )\n  ]\n)->meta::pure::tds::filter(\n  row: meta::pure::tds::TDSRow[1]|$row.getInteger('id') == 1\n)->meta::pure::tds::project(\n  meta::pure::tds::col(\n      row: meta::pure::tds::TDSRow[1]|meta::pure::functions::date::year(%2024-06-15T13:45:22+0000)->meta::pure::functions::string::toString()->meta::pure::functions::string::substring(\n        2,\n        3\n      ),\n      'result'\n    )\n)",
-    "error" : null,
-    "diffs" : [ "Row 0, column 'result': expected '024' but got '2'" ]
-  }, {
-    "id" : "to_char_token__YY",
-    "category" : "format_tokens/to_char_tokens",
-    "path" : "TDS",
-    "state" : "ERROR",
-    "sql" : "SELECT to_char(TIMESTAMP '2024-06-15 13:45:22', 'YY') AS result FROM dates WHERE id = 1",
-    "rewrittenSql" : "SELECT to_char(TIMESTAMP '2024-06-15 13:45:22', 'YY') AS result FROM func('e2e::tds_dates') WHERE id = 1",
-    "generatedSql" : null,
-    "generatedLambda" : null,
-    "error" : "begin 3, end 2, length 4",
-    "diffs" : null
-  }, {
-    "id" : "to_char_token__Y",
-    "category" : "format_tokens/to_char_tokens",
-    "path" : "TDS",
-    "state" : "ERROR",
-    "sql" : "SELECT to_char(TIMESTAMP '2024-06-15 13:45:22', 'Y') AS result FROM dates WHERE id = 1",
-    "rewrittenSql" : "SELECT to_char(TIMESTAMP '2024-06-15 13:45:22', 'Y') AS result FROM func('e2e::tds_dates') WHERE id = 1",
-    "generatedSql" : null,
-    "generatedLambda" : null,
-    "error" : "begin 4, end 1, length 4",
-    "diffs" : null
-  }, {
     "id" : "to_char_token__IYYY",
     "category" : "format_tokens/to_char_tokens",
     "path" : "TDS",
@@ -33628,7 +33595,7 @@
     "rewrittenSql" : "WITH order_totals AS (SELECT person_id, SUM(amount) AS total_orders FROM func('e2e::tds_orders') GROUP BY person_id) SELECT p.name, COALESCE(o.total_orders, 0) AS total FROM func('e2e::tds_persons') p LEFT JOIN order_totals o ON p.id = o.person_id ORDER BY 1",
     "generatedSql" : null,
     "generatedLambda" : null,
-    "error" : "Execution error at (resource:/core_relational/relational/pureToSQLQuery/pureToSQLQuery.pure line:8443 column:36), \"Cast exception: SelectSQLQuery cannot be cast to TdsSelectSqlQuery\"",
+    "error" : "Execution error at (resource:/core_relational/relational/pureToSQLQuery/pureToSQLQuery.pure line:8444 column:36), \"Cast exception: SelectSQLQuery cannot be cast to TdsSelectSqlQuery\"",
     "diffs" : null
   }, {
     "id" : "cte_in_join",
@@ -33650,7 +33617,7 @@
     "rewrittenSql" : "WITH dept_avg AS (SELECT dept_id, AVG(salary) AS avg_sal FROM func('e2e::tds_persons') WHERE salary IS NOT NULL GROUP BY dept_id) SELECT d.name, COALESCE(da.avg_sal, 0) AS avg_salary FROM func('e2e::tds_departments') d LEFT JOIN dept_avg da ON d.id = da.dept_id ORDER BY 1",
     "generatedSql" : null,
     "generatedLambda" : null,
-    "error" : "Execution error at (resource:/core_relational/relational/pureToSQLQuery/pureToSQLQuery.pure line:8443 column:36), \"Cast exception: SelectSQLQuery cannot be cast to TdsSelectSqlQuery\"",
+    "error" : "Execution error at (resource:/core_relational/relational/pureToSQLQuery/pureToSQLQuery.pure line:8444 column:36), \"Cast exception: SelectSQLQuery cannot be cast to TdsSelectSqlQuery\"",
     "diffs" : null
   }, {
     "id" : "cte_in_join_dept",
@@ -34365,7 +34332,7 @@
     "rewrittenSql" : "SELECT g.val FROM GENERATE_SERIES(1, 5) AS g(val) ORDER BY 1",
     "generatedSql" : null,
     "generatedLambda" : null,
-    "error" : "ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/execution/execute, status=500): PureAssertFailException: Assert failure at (resource:/core_external_language_java/generation/expressionGeneration.pure line:321 column:10), \"eval_Function_1__V_m_ is prohibited!\"",
+    "error" : "ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/execution/execute, status=500): PureAssertFailException: Assert failure at (resource:/core_external_language_java/generation/expressionGeneration.pure line:330 column:10), \"eval_Function_1__V_m_ is prohibited!\"",
     "diffs" : null
   }, {
     "id" : "lateral_function_cross_join",
@@ -34552,7 +34519,7 @@
     "rewrittenSql" : "SELECT p.name, u.val FROM func('e2e::rel_persons__Relation_1_') p CROSS JOIN LATERAL UNNEST(CASE WHEN p.dept_id = 1 THEN ARRAY[1, 2] ELSE ARRAY[3, 4] END) AS u(val) WHERE p.id <= 3 ORDER BY 1, 2",
     "generatedSql" : null,
     "generatedLambda" : null,
-    "error" : "ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/execution/execute, status=500): PureAssertFailException: Assert failure at (resource:/core_relational/relational/sqlQueryToString/dbExtension.pure line:1299 column:4), \"if() takes exactly 3 parameters (condition, then, else), was called with 5 instead\"",
+    "error" : "ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/execution/execute, status=500): PureAssertFailException: Assert failure at (resource:/core_relational/relational/sqlQueryToString/dbExtension.pure line:1301 column:4), \"if() takes exactly 3 parameters (condition, then, else), was called with 5 instead\"",
     "diffs" : null
   }, {
     "id" : "lateral_unnest_left_join",
@@ -35091,7 +35058,7 @@
     "rewrittenSql" : "SELECT u.val FROM UNNEST(STRING_TO_ARRAY('one|two|three|four', '|')) AS u(val) ORDER BY 1",
     "generatedSql" : null,
     "generatedLambda" : null,
-    "error" : "ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/execution/execute, status=500): PureAssertFailException: Assert failure at (resource:/core_external_language_java/generation/expressionGeneration.pure line:321 column:10), \"eval_Function_1__V_m_ is prohibited!\"",
+    "error" : "ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/execution/execute, status=500): PureAssertFailException: Assert failure at (resource:/core_external_language_java/generation/expressionGeneration.pure line:330 column:10), \"eval_Function_1__V_m_ is prohibited!\"",
     "diffs" : null
   }, {
     "id" : "lateral_unqualified_correlated_column",
@@ -41059,9 +41026,9 @@
     }
   }, {
     "tds" : {
-      "pass" : 22,
-      "fail" : 2,
-      "error" : 34,
+      "pass" : 25,
+      "fail" : 1,
+      "error" : 32,
       "skip" : 0,
       "bug" : 0,
       "total" : 58
@@ -69933,12 +69900,10 @@
     "sql" : "SELECT to_char(TIMESTAMP '2024-06-15 13:45:22', 'YYYY') AS result FROM dates WHERE id = 1"
   }, {
     "path" : "TDS",
-    "generatedSql" : "select Text'2' as \"result\" from public.dates as \"root\" where \"root\".id = 1",
     "id" : "to_char_token__YYY",
-    "state" : "FAIL",
+    "state" : "PASS",
     "rewrittenSql" : "SELECT to_char(TIMESTAMP '2024-06-15 13:45:22', 'YYY') AS result FROM func('e2e::tds_dates') WHERE id = 1",
-    "sql" : "SELECT to_char(TIMESTAMP '2024-06-15 13:45:22', 'YYY') AS result FROM dates WHERE id = 1",
-    "generatedLambda" : "|e2e::DateRow.all()->meta::pure::tds::project(\n  [\n    meta::pure::tds::col(\n      x: e2e::DateRow[1]|$x.id,\n      'id'\n    ),\n    meta::pure::tds::col(\n      x: e2e::DateRow[1]|$x.d,\n      'd'\n    ),\n    meta::pure::tds::col(\n      x: e2e::DateRow[1]|$x.ts,\n      'ts'\n    ),\n    meta::pure::tds::col(\n      x: e2e::DateRow[1]|$x.tsz,\n      'tsz'\n    )\n  ]\n)->meta::pure::tds::filter(\n  row: meta::pure::tds::TDSRow[1]|$row.getInteger('id') == 1\n)->meta::pure::tds::project(\n  meta::pure::tds::col(\n      row: meta::pure::tds::TDSRow[1]|meta::pure::functions::date::year(%2024-06-15T13:45:22+0000)->meta::pure::functions::string::toString()->meta::pure::functions::string::substring(\n        2,\n        3\n      ),\n      'result'\n    )\n)"
+    "sql" : "SELECT to_char(TIMESTAMP '2024-06-15 13:45:22', 'YYY') AS result FROM dates WHERE id = 1"
   }, {
     "path" : "Relation",
     "id" : "to_char_token__YYY",
@@ -69954,7 +69919,7 @@
   }, {
     "path" : "TDS",
     "id" : "to_char_token__YY",
-    "state" : "ERROR",
+    "state" : "PASS",
     "rewrittenSql" : "SELECT to_char(TIMESTAMP '2024-06-15 13:45:22', 'YY') AS result FROM func('e2e::tds_dates') WHERE id = 1",
     "sql" : "SELECT to_char(TIMESTAMP '2024-06-15 13:45:22', 'YY') AS result FROM dates WHERE id = 1"
   }, {
@@ -69972,7 +69937,7 @@
   }, {
     "path" : "TDS",
     "id" : "to_char_token__Y",
-    "state" : "ERROR",
+    "state" : "PASS",
     "rewrittenSql" : "SELECT to_char(TIMESTAMP '2024-06-15 13:45:22', 'Y') AS result FROM func('e2e::tds_dates') WHERE id = 1",
     "sql" : "SELECT to_char(TIMESTAMP '2024-06-15 13:45:22', 'Y') AS result FROM dates WHERE id = 1"
   }, {

@@ -35,7 +35,7 @@ li { margin: 0.3em 0; }
 <body>
 <h1>Postgres Date/Time Format Token Coverage — Legend SQL</h1>
 <p>Reference: <a href="https://www.postgresql.org/docs/16/functions-formatting.html">PostgreSQL 16 Data Type Formatting Functions</a> (Table 9.25) and <a href="https://www.postgresql.org/docs/16/functions-datetime.html">Date/Time Functions</a> (Table 9.33).</p>
-<h2><code>to_char</code> tokens (22/58 TDS PASS, 25/58 Relation PASS, 25/58 Grammar PASS)</h2>
+<h2><code>to_char</code> tokens (25/58 TDS PASS, 25/58 Relation PASS, 25/58 Grammar PASS)</h2>
 <table>
 <thead>
 <tr>
@@ -147,21 +147,21 @@ li { margin: 0.3em 0; }
 </tr>
 <tr>
 <td><code>YYY</code></td>
-<td>FAIL</td>
+<td>PASS</td>
 <td>PASS</td>
 <td>PASS</td>
 <td>to_char_token__YYY</td>
 </tr>
 <tr>
 <td><code>YY</code></td>
-<td>ERROR</td>
+<td>PASS</td>
 <td>PASS</td>
 <td>PASS</td>
 <td>to_char_token__YY</td>
 </tr>
 <tr>
 <td><code>Y</code></td>
-<td>ERROR</td>
+<td>PASS</td>
 <td>PASS</td>
 <td>PASS</td>
 <td>to_char_token__Y</td>
