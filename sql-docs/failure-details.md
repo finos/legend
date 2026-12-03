@@ -4,7 +4,7 @@ Full expected (Postgres) vs actual (Legend) result sets for every test where res
 
 ---
 
-**Total result mismatches:** 127
+**Total result mismatches:** 126
 
 ## Table of Contents
 
@@ -85,7 +85,6 @@ Full expected (Postgres) vs actual (Legend) result sets for every test where res
 - [between__int__null \[Grammar\]](#fail-between__int__null-Grammar)
 - [is_distinct_from__int__one_null \[Relation\]](#fail-is_distinct_from__int__one_null-Relation)
 - [is_distinct_from__int__one_null \[Grammar\]](#fail-is_distinct_from__int__one_null-Grammar)
-- [to_char_token__YYY \[TDS\]](#fail-to_char_token__YYY-TDS)
 - [to_char_token__D \[TDS\]](#fail-to_char_token__D-TDS)
 - [to_char_token__D \[Relation\]](#fail-to_char_token__D-Relation)
 - [to_char_token__D \[Grammar\]](#fail-to_char_token__D-Grammar)
@@ -5075,76 +5074,6 @@ select "root".id as "id", not (("root".int_val is null and 42 is null) or "root"
 | id | result |
 | --- | --- |
 | 5 | _NULL_ |
-
----
-
-<a id="fail-to_char_token__YYY-TDS"></a>
-
-### ❌ to_char_token__YYY [TDS]
-
-**SQL (Postgres):**
-```sql
-SELECT to_char(TIMESTAMP '2024-06-15 13:45:22', 'YYY') AS result FROM dates WHERE id = 1
-```
-
-**SQL (Legend, rewritten):**
-```sql
-SELECT to_char(TIMESTAMP '2024-06-15 13:45:22', 'YYY') AS result FROM func('e2e::tds_dates') WHERE id = 1
-```
-
-**SQL (Generated, executed against DB):**
-```sql
-select Text'2' as "result" from public.dates as "root" where "root".id = 1
-```
-
-**Lambda (Pure expression):**
-```json
-|e2e::DateRow.all()->meta::pure::tds::project(
-  [
-    meta::pure::tds::col(
-      x: e2e::DateRow[1]|$x.id,
-      'id'
-    ),
-    meta::pure::tds::col(
-      x: e2e::DateRow[1]|$x.d,
-      'd'
-    ),
-    meta::pure::tds::col(
-      x: e2e::DateRow[1]|$x.ts,
-      'ts'
-    ),
-    meta::pure::tds::col(
-      x: e2e::DateRow[1]|$x.tsz,
-      'tsz'
-    )
-  ]
-)->meta::pure::tds::filter(
-  row: meta::pure::tds::TDSRow[1]|$row.getInteger('id') == 1
-)->meta::pure::tds::project(
-  meta::pure::tds::col(
-      row: meta::pure::tds::TDSRow[1]|meta::pure::functions::date::year(%2024-06-15T13:45:22+0000)->meta::pure::functions::string::toString()->meta::pure::functions::string::substring(
-        2,
-        3
-      ),
-      'result'
-    )
-)
-```
-
-**Differences:**
-- Row 0, column 'result': expected '024' but got '2'
-
-**Expected (Postgres):**
-
-| result |
-| --- |
-| 024 |
-
-**Actual (Legend):**
-
-| result |
-| --- |
-| 2 |
 
 ---
 

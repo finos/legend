@@ -159,8 +159,8 @@ See [full details](format-token-coverage.md) for per-token results.
 | Metric | TDS | Relation | Grammar |
 |--------|-----|----------|---------|
 | Total tokens | 80 | 80 | 80 |
-| ✅ PASS | 33 | 36 | 36 |
-| **Pass rate** | **41.3%** | **45.0%** | **45.0%** |
+| ✅ PASS | 36 | 36 | 36 |
+| **Pass rate** | **45.0%** | **45.0%** | **45.0%** |
 
 ---
 
@@ -209,8 +209,8 @@ Combined pass rate across function coverage and structural parity.
 
 | Path | Pass | Tested | Pass Rate |
 |------|------|--------|-----------|
-| TDS | 625 | 1629 | **38.4%** |
+| TDS | 628 | 1629 | **38.6%** |
 | Relation | 803 | 1803 | **44.5%** |
 | Grammar | 801 | 1822 | **44.0%** |
-| **Combined** | **2229** | **5094** | **43.8%** |
+| **Combined** | **2232** | **5094** | **43.8%** |
 

@@ -2375,7 +2375,7 @@ SELECT g.val FROM GENERATE_SERIES(1, 5) AS g(val) ORDER BY 1
 ```
 
 **Error:**
-> ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/execution/execute, status=500): PureAssertFailException: Assert failure at (resource:/core_external_language_java/generation/expressionGeneration.pure line:321 column:10), "eval_Function_1__V_m_ is prohibited!"
+> ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/execution/execute, status=500): PureAssertFailException: Assert failure at (resource:/core_external_language_java/generation/expressionGeneration.pure line:330 column:10), "eval_Function_1__V_m_ is prohibited!"
 
 
 <br>
@@ -2500,7 +2500,7 @@ SELECT p.name, u.val FROM func('e2e::rel_persons__Relation_1_') p CROSS JOIN LAT
 ```
 
 **Error:**
-> ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/execution/execute, status=500): PureAssertFailException: Assert failure at (resource:/core_relational/relational/sqlQueryToString/dbExtension.pure line:1299 column:4), "if() takes exactly 3 parameters (condition, then, else), was called with 5 instead"
+> ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/execution/execute, status=500): PureAssertFailException: Assert failure at (resource:/core_relational/relational/sqlQueryToString/dbExtension.pure line:1301 column:4), "if() takes exactly 3 parameters (condition, then, else), was called with 5 instead"
 
 
 <br>
@@ -2670,7 +2670,7 @@ SELECT u.val FROM UNNEST(STRING_TO_ARRAY('one|two|three|four', '|')) AS u(val) O
 ```
 
 **Error:**
-> ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/execution/execute, status=500): PureAssertFailException: Assert failure at (resource:/core_external_language_java/generation/expressionGeneration.pure line:321 column:10), "eval_Function_1__V_m_ is prohibited!"
+> ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/execution/execute, status=500): PureAssertFailException: Assert failure at (resource:/core_external_language_java/generation/expressionGeneration.pure line:330 column:10), "eval_Function_1__V_m_ is prohibited!"
 
 
 <br>
@@ -10713,7 +10713,7 @@ WITH order_totals AS (SELECT person_id, SUM(amount) AS total_orders FROM func('e
 ```
 
 **Error:**
-> Execution error at (resource:/core_relational/relational/pureToSQLQuery/pureToSQLQuery.pure line:8443 column:36), "Cast exception: SelectSQLQuery cannot be cast to TdsSelectSqlQuery"
+> Execution error at (resource:/core_relational/relational/pureToSQLQuery/pureToSQLQuery.pure line:8444 column:36), "Cast exception: SelectSQLQuery cannot be cast to TdsSelectSqlQuery"
 
 
 <br>
@@ -10733,7 +10733,7 @@ WITH dept_avg AS (SELECT dept_id, AVG(salary) AS avg_sal FROM func('e2e::tds_per
 ```
 
 **Error:**
-> Execution error at (resource:/core_relational/relational/pureToSQLQuery/pureToSQLQuery.pure line:8443 column:36), "Cast exception: SelectSQLQuery cannot be cast to TdsSelectSqlQuery"
+> Execution error at (resource:/core_relational/relational/pureToSQLQuery/pureToSQLQuery.pure line:8444 column:36), "Cast exception: SelectSQLQuery cannot be cast to TdsSelectSqlQuery"
 
 
 <br>

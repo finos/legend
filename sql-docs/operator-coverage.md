@@ -13251,7 +13251,7 @@ SELECT ARRAY[1, 2, 3] <> ARRAY[4, 5, 6] AS result FROM func('e2e::rel_persons__R
 ```
 
 **Error:**
-> ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/execution/execute, status=500): PureAssertFailException: Assert failure at (resource:/core_relational/relational/pureToSQLQuery/pureToSQLQuery.pure line:9868 column:4), "Left multiplicity error. Please use 'exists' instead of '==' in the expression: [1, 2, 3] == [4, 5, 6]"
+> ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/execution/execute, status=500): PureAssertFailException: Assert failure at (resource:/core_relational/relational/pureToSQLQuery/pureToSQLQuery.pure line:9869 column:4), "Left multiplicity error. Please use 'exists' instead of '==' in the expression: [1, 2, 3] == [4, 5, 6]"
 
 
 <br>
@@ -13336,7 +13336,7 @@ SELECT ARRAY[1, 2, 3] = ARRAY[1, 2, 3] AS result FROM func('e2e::rel_persons__Re
 ```
 
 **Error:**
-> ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/execution/execute, status=500): PureAssertFailException: Assert failure at (resource:/core_relational/relational/pureToSQLQuery/pureToSQLQuery.pure line:9868 column:4), "Left multiplicity error. Please use 'exists' instead of '==' in the expression: [1, 2, 3] == [1, 2, 3]"
+> ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/execution/execute, status=500): PureAssertFailException: Assert failure at (resource:/core_relational/relational/pureToSQLQuery/pureToSQLQuery.pure line:9869 column:4), "Left multiplicity error. Please use 'exists' instead of '==' in the expression: [1, 2, 3] == [1, 2, 3]"
 
 
 <br>
@@ -14068,7 +14068,7 @@ SELECT INTERVAL '1 day' + INTERVAL '2 hours' AS result FROM func('e2e::tds_dates
 ```
 
 **Error:**
-> Execution error at (resource:/core_external_query_sql/binding/fromPure/fromPure.pure line:5436 column:13), "Match failure: IntervalLiteralWrapperObject instanceOf IntervalLiteralWrapper"
+> Execution error at (resource:/core_external_query_sql/binding/fromPure/fromPure.pure line:5485 column:13), "Match failure: IntervalLiteralWrapperObject instanceOf IntervalLiteralWrapper"
 
 📗 **Relation Path**
 
@@ -14083,7 +14083,7 @@ SELECT INTERVAL '1 day' + INTERVAL '2 hours' AS result FROM func('e2e::rel_dates
 ```
 
 **Error:**
-> Execution error at (resource:/core_external_query_sql/binding/fromPure/fromPure.pure line:5436 column:13), "Match failure: IntervalLiteralWrapperObject instanceOf IntervalLiteralWrapper"
+> Execution error at (resource:/core_external_query_sql/binding/fromPure/fromPure.pure line:5485 column:13), "Match failure: IntervalLiteralWrapperObject instanceOf IntervalLiteralWrapper"
 
 📙 **Grammar Path**
 
@@ -14098,7 +14098,7 @@ SELECT INTERVAL '1 day' + INTERVAL '2 hours' AS result FROM func('e2e::rel_dates
 ```
 
 **Error:**
-> ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/compilation/lambdaRelationType, status=400): Execution error at (resource:/core_external_query_sql/binding/fromPure/fromPure.pure line:5436 column:13), "Match failure: IntervalLiteralWrapperObject instanceOf IntervalLiteralWrapper"
+> ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/compilation/lambdaRelationType, status=400): Execution error at (resource:/core_external_query_sql/binding/fromPure/fromPure.pure line:5485 column:13), "Match failure: IntervalLiteralWrapperObject instanceOf IntervalLiteralWrapper"
 
 
 <br>
@@ -14268,7 +14268,7 @@ SELECT INTERVAL '1 day' - INTERVAL '2 hours' AS result FROM func('e2e::tds_dates
 ```
 
 **Error:**
-> Execution error at (resource:/core_external_query_sql/binding/fromPure/fromPure.pure line:5436 column:13), "Match failure: IntervalLiteralWrapperObject instanceOf IntervalLiteralWrapper"
+> Execution error at (resource:/core_external_query_sql/binding/fromPure/fromPure.pure line:5485 column:13), "Match failure: IntervalLiteralWrapperObject instanceOf IntervalLiteralWrapper"
 
 📗 **Relation Path**
 
@@ -14283,7 +14283,7 @@ SELECT INTERVAL '1 day' - INTERVAL '2 hours' AS result FROM func('e2e::rel_dates
 ```
 
 **Error:**
-> Execution error at (resource:/core_external_query_sql/binding/fromPure/fromPure.pure line:5436 column:13), "Match failure: IntervalLiteralWrapperObject instanceOf IntervalLiteralWrapper"
+> Execution error at (resource:/core_external_query_sql/binding/fromPure/fromPure.pure line:5485 column:13), "Match failure: IntervalLiteralWrapperObject instanceOf IntervalLiteralWrapper"
 
 📙 **Grammar Path**
 
@@ -14298,7 +14298,7 @@ SELECT INTERVAL '1 day' - INTERVAL '2 hours' AS result FROM func('e2e::rel_dates
 ```
 
 **Error:**
-> ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/compilation/lambdaRelationType, status=400): Execution error at (resource:/core_external_query_sql/binding/fromPure/fromPure.pure line:5436 column:13), "Match failure: IntervalLiteralWrapperObject instanceOf IntervalLiteralWrapper"
+> ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/compilation/lambdaRelationType, status=400): Execution error at (resource:/core_external_query_sql/binding/fromPure/fromPure.pure line:5485 column:13), "Match failure: IntervalLiteralWrapperObject instanceOf IntervalLiteralWrapper"
 
 
 <br>
