@@ -1203,3 +1203,23 @@ week,week_ending,commit,era,adapter,group,platform,tests_passed,suite_tests,test
 2026-W48,2026-11-27,641146ecb5,json,Spanner,Store_Relational,compiled,511,1462,34.95,117,260,45.0,1462,260
 2026-W48,2026-11-27,641146ecb5,json,SqlServer,Store_Relational,compiled,674,1462,46.1,147,260,56.54,1462,260
 2026-W48,2026-11-27,641146ecb5,json,Trino,Store_Relational,compiled,802,1462,54.86,167,260,64.23,1462,260
+2026-W49,2026-12-03,177539bda5,json,BigQuery,Store_Relational,compiled,924,1465,63.07,187,260,71.92,1465,260
+2026-W49,2026-12-03,177539bda5,json,ClickHouse,Store_Relational,compiled,801,1465,54.68,180,260,69.23,1465,260
+2026-W49,2026-12-03,177539bda5,json,DB2,Store_Relational,compiled,861,1465,58.77,171,260,65.77,1465,260
+2026-W49,2026-12-03,177539bda5,json,Databricks,Store_Relational,compiled,1174,1465,80.14,231,260,88.85,1465,260
+2026-W49,2026-12-03,177539bda5,json,Deephaven,Store_Deephaven,compiled,72,1465,4.91,30,260,11.54,935,155
+2026-W49,2026-12-03,177539bda5,json,DuckDB,Store_Relational,compiled,1206,1465,82.32,230,260,88.46,1465,260
+2026-W49,2026-12-03,177539bda5,json,H2,Store_Relational,compiled,971,1465,66.28,188,260,72.31,1465,260
+2026-W49,2026-12-03,177539bda5,json,Java,Platform,compiled,515,1465,35.15,148,260,56.92,1377,253
+2026-W49,2026-12-03,177539bda5,json,MemSQL,Store_Relational,compiled,604,1465,41.23,153,260,58.85,1465,260
+2026-W49,2026-12-03,177539bda5,json,Native (compiled),,compiled,1459,1465,99.59,260,260,100.0,1465,260
+2026-W49,2026-12-03,177539bda5,json,Native (interpreted),,interpreted,1458,1465,99.52,260,260,100.0,1465,260
+2026-W49,2026-12-03,177539bda5,json,Oracle,Store_Relational,compiled,822,1465,56.11,170,260,65.38,1465,260
+2026-W49,2026-12-03,177539bda5,json,Postgres,Store_Relational,compiled,1091,1465,74.47,211,260,81.15,1465,260
+2026-W49,2026-12-03,177539bda5,json,PythonLegendQL,Reverse_PCT,compiled,599,1465,40.89,126,260,48.46,1459,254
+2026-W49,2026-12-03,177539bda5,json,PythonPandasAPI,Reverse_PCT,compiled,601,1465,41.02,129,260,49.62,1459,254
+2026-W49,2026-12-03,177539bda5,json,SQL,Reverse_PCT,compiled,482,1465,32.9,114,260,43.85,1459,254
+2026-W49,2026-12-03,177539bda5,json,Snowflake,Store_Relational,compiled,1185,1465,80.89,227,260,87.31,1465,260
+2026-W49,2026-12-03,177539bda5,json,Spanner,Store_Relational,compiled,514,1465,35.09,117,260,45.0,1465,260
+2026-W49,2026-12-03,177539bda5,json,SqlServer,Store_Relational,compiled,680,1465,46.42,147,260,56.54,1465,260
+2026-W49,2026-12-03,177539bda5,json,Trino,Store_Relational,compiled,805,1465,54.95,167,260,64.23,1465,260
