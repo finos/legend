@@ -7866,7 +7866,7 @@
     "rewrittenSql" : "SELECT JSON_BUILD_OBJECT() AS result FROM func('e2e::rel_json_data__Relation_1_') WHERE id = 1",
     "generatedSql" : null,
     "generatedLambda" : null,
-    "error" : "ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/execution/execute, status=500): PureExecutionException: Execution error at (resource:/core_relational/relational/pureToSQLQuery/pureToSQLQuery.pure line:11589 column:65), \"The system is trying to get an element at offset 0 where the collection is of size 0\"",
+    "error" : "ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/execution/execute, status=500): PureExecutionException: Execution error at (resource:/core_relational/relational/pureToSQLQuery/pureToSQLQuery.pure line:11692 column:65), \"The system is trying to get an element at offset 0 where the collection is of size 0\"",
     "diffs" : null
   }, {
     "id" : "json_build_object__variadic__from_column",
@@ -14081,7 +14081,7 @@
     "rewrittenSql" : "SELECT name, LAST_VALUE(name) OVER (ORDER BY name ROWS BETWEEN UNBOUNDED PRECEDING AND UNBOUNDED FOLLOWING) AS result FROM func('e2e::rel_persons') WHERE name IS NOT NULL ORDER BY name",
     "generatedSql" : null,
     "generatedLambda" : null,
-    "error" : "Cannot invoke \"Object.getClass()\" because \"resO\" is null",
+    "error" : "A column specification list (~[...]) must contain at least one column",
     "diffs" : null
   }, {
     "id" : "last_value__anyelement__from_table",
@@ -14092,7 +14092,7 @@
     "rewrittenSql" : "SELECT name, LAST_VALUE(name) OVER (ORDER BY name ROWS BETWEEN UNBOUNDED PRECEDING AND UNBOUNDED FOLLOWING) AS result FROM func('e2e::rel_persons__Relation_1_') WHERE name IS NOT NULL ORDER BY name",
     "generatedSql" : null,
     "generatedLambda" : null,
-    "error" : "ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/compilation/lambdaRelationType, status=400): Cannot invoke \"Object.getClass()\" because \"resO\" is null",
+    "error" : "ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/compilation/lambdaRelationType, status=400): A column specification list (~[...]) must contain at least one column",
     "diffs" : null
   }, {
     "id" : "lead__anyelement__from_table",
@@ -14356,7 +14356,7 @@
     "rewrittenSql" : "SELECT g.val AS result FROM GENERATE_SERIES(1::bigint, 5::bigint) AS g(val) ORDER BY 1",
     "generatedSql" : null,
     "generatedLambda" : null,
-    "error" : "ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/execution/execute, status=500): PureAssertFailException: Assert failure at (resource:/core_external_language_java/generation/expressionGeneration.pure line:330 column:10), \"eval_Function_1__V_m_ is prohibited!\"",
+    "error" : "ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/execution/execute, status=500): PureAssertFailException: Assert failure at (resource:/core_external_language_java/generation/expressionGeneration.pure line:336 column:10), \"eval_Function_1__V_m_ is prohibited!\"",
     "diffs" : null
   }, {
     "id" : "generate_series__big_big_big__from_table",
@@ -14389,7 +14389,7 @@
     "rewrittenSql" : "SELECT g.val AS result FROM GENERATE_SERIES(1::bigint, 10::bigint, 2::bigint) AS g(val) ORDER BY 1",
     "generatedSql" : null,
     "generatedLambda" : null,
-    "error" : "ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/execution/execute, status=500): PureAssertFailException: Assert failure at (resource:/core_external_language_java/generation/expressionGeneration.pure line:330 column:10), \"eval_Function_1__V_m_ is prohibited!\"",
+    "error" : "ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/execution/execute, status=500): PureAssertFailException: Assert failure at (resource:/core_external_language_java/generation/expressionGeneration.pure line:336 column:10), \"eval_Function_1__V_m_ is prohibited!\"",
     "diffs" : null
   }, {
     "id" : "generate_series__int_int__from_table",
@@ -14422,7 +14422,7 @@
     "rewrittenSql" : "SELECT g.val AS result FROM GENERATE_SERIES(1, 5) AS g(val) ORDER BY 1",
     "generatedSql" : null,
     "generatedLambda" : null,
-    "error" : "ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/execution/execute, status=500): PureAssertFailException: Assert failure at (resource:/core_external_language_java/generation/expressionGeneration.pure line:330 column:10), \"eval_Function_1__V_m_ is prohibited!\"",
+    "error" : "ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/execution/execute, status=500): PureAssertFailException: Assert failure at (resource:/core_external_language_java/generation/expressionGeneration.pure line:336 column:10), \"eval_Function_1__V_m_ is prohibited!\"",
     "diffs" : null
   }, {
     "id" : "generate_series__int_int_int__from_table",
@@ -14455,7 +14455,7 @@
     "rewrittenSql" : "SELECT g.val AS result FROM GENERATE_SERIES(0, 20, 5) AS g(val) ORDER BY 1",
     "generatedSql" : null,
     "generatedLambda" : null,
-    "error" : "ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/execution/execute, status=500): PureAssertFailException: Assert failure at (resource:/core_external_language_java/generation/expressionGeneration.pure line:330 column:10), \"eval_Function_1__V_m_ is prohibited!\"",
+    "error" : "ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/execution/execute, status=500): PureAssertFailException: Assert failure at (resource:/core_external_language_java/generation/expressionGeneration.pure line:336 column:10), \"eval_Function_1__V_m_ is prohibited!\"",
     "diffs" : null
   }, {
     "id" : "generate_series__num_num__from_table",
@@ -14653,7 +14653,7 @@
     "rewrittenSql" : "SELECT g.val AS result FROM GENERATE_SERIES(5, 1) AS g(val) ORDER BY 1",
     "generatedSql" : null,
     "generatedLambda" : null,
-    "error" : "ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/execution/execute, status=500): PureAssertFailException: Assert failure at (resource:/core_external_language_java/generation/expressionGeneration.pure line:330 column:10), \"eval_Function_1__V_m_ is prohibited!\"",
+    "error" : "ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/execution/execute, status=500): PureAssertFailException: Assert failure at (resource:/core_external_language_java/generation/expressionGeneration.pure line:336 column:10), \"eval_Function_1__V_m_ is prohibited!\"",
     "diffs" : null
   }, {
     "id" : "generate_series_negative_step",
@@ -14686,7 +14686,7 @@
     "rewrittenSql" : "SELECT g.val AS result FROM GENERATE_SERIES(5, 1, -1) AS g(val) ORDER BY 1",
     "generatedSql" : null,
     "generatedLambda" : null,
-    "error" : "ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/execution/execute, status=500): PureAssertFailException: Assert failure at (resource:/core_external_language_java/generation/expressionGeneration.pure line:330 column:10), \"eval_Function_1__V_m_ is prohibited!\"",
+    "error" : "ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/execution/execute, status=500): PureAssertFailException: Assert failure at (resource:/core_external_language_java/generation/expressionGeneration.pure line:336 column:10), \"eval_Function_1__V_m_ is prohibited!\"",
     "diffs" : null
   }, {
     "id" : "generate_series_single_value",
@@ -14719,7 +14719,7 @@
     "rewrittenSql" : "SELECT g.val AS result FROM GENERATE_SERIES(1, 1) AS g(val) ORDER BY 1",
     "generatedSql" : null,
     "generatedLambda" : null,
-    "error" : "ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/execution/execute, status=500): PureAssertFailException: Assert failure at (resource:/core_external_language_java/generation/expressionGeneration.pure line:330 column:10), \"eval_Function_1__V_m_ is prohibited!\"",
+    "error" : "ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/execution/execute, status=500): PureAssertFailException: Assert failure at (resource:/core_external_language_java/generation/expressionGeneration.pure line:336 column:10), \"eval_Function_1__V_m_ is prohibited!\"",
     "diffs" : null
   }, {
     "id" : "generate_series_in_from",
@@ -14752,7 +14752,7 @@
     "rewrittenSql" : "SELECT g.result FROM GENERATE_SERIES(1, 3) AS g(result) ORDER BY 1",
     "generatedSql" : null,
     "generatedLambda" : null,
-    "error" : "ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/execution/execute, status=500): PureAssertFailException: Assert failure at (resource:/core_external_language_java/generation/expressionGeneration.pure line:330 column:10), \"eval_Function_1__V_m_ is prohibited!\"",
+    "error" : "ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/execution/execute, status=500): PureAssertFailException: Assert failure at (resource:/core_external_language_java/generation/expressionGeneration.pure line:336 column:10), \"eval_Function_1__V_m_ is prohibited!\"",
     "diffs" : null
   }, {
     "id" : "generate_series_cross_join",
@@ -18008,7 +18008,7 @@
     "rewrittenSql" : "SELECT INTERVAL '1 day' + INTERVAL '2 hours' AS result FROM func('e2e::tds_dates') WHERE id = 1",
     "generatedSql" : null,
     "generatedLambda" : null,
-    "error" : "Execution error at (resource:/core_external_query_sql/binding/fromPure/fromPure.pure line:5485 column:13), \"Match failure: IntervalLiteralWrapperObject instanceOf IntervalLiteralWrapper\"",
+    "error" : "Execution error at (resource:/core_external_query_sql/binding/fromPure/fromPure.pure line:5487 column:13), \"Match failure: IntervalLiteralWrapperObject instanceOf IntervalLiteralWrapper\"",
     "diffs" : null
   }, {
     "id" : "op_add__interval_plus_interval",
@@ -18019,7 +18019,7 @@
     "rewrittenSql" : "SELECT INTERVAL '1 day' + INTERVAL '2 hours' AS result FROM func('e2e::rel_dates') WHERE id = 1",
     "generatedSql" : null,
     "generatedLambda" : null,
-    "error" : "Execution error at (resource:/core_external_query_sql/binding/fromPure/fromPure.pure line:5485 column:13), \"Match failure: IntervalLiteralWrapperObject instanceOf IntervalLiteralWrapper\"",
+    "error" : "Execution error at (resource:/core_external_query_sql/binding/fromPure/fromPure.pure line:5487 column:13), \"Match failure: IntervalLiteralWrapperObject instanceOf IntervalLiteralWrapper\"",
     "diffs" : null
   }, {
     "id" : "op_add__interval_plus_interval",
@@ -18030,7 +18030,7 @@
     "rewrittenSql" : "SELECT INTERVAL '1 day' + INTERVAL '2 hours' AS result FROM func('e2e::rel_dates__Relation_1_') WHERE id = 1",
     "generatedSql" : null,
     "generatedLambda" : null,
-    "error" : "ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/compilation/lambdaRelationType, status=400): Execution error at (resource:/core_external_query_sql/binding/fromPure/fromPure.pure line:5485 column:13), \"Match failure: IntervalLiteralWrapperObject instanceOf IntervalLiteralWrapper\"",
+    "error" : "ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/compilation/lambdaRelationType, status=400): Execution error at (resource:/core_external_query_sql/binding/fromPure/fromPure.pure line:5487 column:13), \"Match failure: IntervalLiteralWrapperObject instanceOf IntervalLiteralWrapper\"",
     "diffs" : null
   }, {
     "id" : "op_add__interval_plus_time",
@@ -18338,7 +18338,7 @@
     "rewrittenSql" : "SELECT INTERVAL '1 day' - INTERVAL '2 hours' AS result FROM func('e2e::tds_dates') WHERE id = 1",
     "generatedSql" : null,
     "generatedLambda" : null,
-    "error" : "Execution error at (resource:/core_external_query_sql/binding/fromPure/fromPure.pure line:5485 column:13), \"Match failure: IntervalLiteralWrapperObject instanceOf IntervalLiteralWrapper\"",
+    "error" : "Execution error at (resource:/core_external_query_sql/binding/fromPure/fromPure.pure line:5487 column:13), \"Match failure: IntervalLiteralWrapperObject instanceOf IntervalLiteralWrapper\"",
     "diffs" : null
   }, {
     "id" : "op_sub__interval_minus_interval",
@@ -18349,7 +18349,7 @@
     "rewrittenSql" : "SELECT INTERVAL '1 day' - INTERVAL '2 hours' AS result FROM func('e2e::rel_dates') WHERE id = 1",
     "generatedSql" : null,
     "generatedLambda" : null,
-    "error" : "Execution error at (resource:/core_external_query_sql/binding/fromPure/fromPure.pure line:5485 column:13), \"Match failure: IntervalLiteralWrapperObject instanceOf IntervalLiteralWrapper\"",
+    "error" : "Execution error at (resource:/core_external_query_sql/binding/fromPure/fromPure.pure line:5487 column:13), \"Match failure: IntervalLiteralWrapperObject instanceOf IntervalLiteralWrapper\"",
     "diffs" : null
   }, {
     "id" : "op_sub__interval_minus_interval",
@@ -18360,7 +18360,7 @@
     "rewrittenSql" : "SELECT INTERVAL '1 day' - INTERVAL '2 hours' AS result FROM func('e2e::rel_dates__Relation_1_') WHERE id = 1",
     "generatedSql" : null,
     "generatedLambda" : null,
-    "error" : "ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/compilation/lambdaRelationType, status=400): Execution error at (resource:/core_external_query_sql/binding/fromPure/fromPure.pure line:5485 column:13), \"Match failure: IntervalLiteralWrapperObject instanceOf IntervalLiteralWrapper\"",
+    "error" : "ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/compilation/lambdaRelationType, status=400): Execution error at (resource:/core_external_query_sql/binding/fromPure/fromPure.pure line:5487 column:13), \"Match failure: IntervalLiteralWrapperObject instanceOf IntervalLiteralWrapper\"",
     "diffs" : null
   }, {
     "id" : "op_sub__pg_lsn_minus_pg_lsn",
@@ -21022,7 +21022,7 @@
     "rewrittenSql" : "SELECT ARRAY[1, 2, 3] = ARRAY[1, 2, 3] AS result FROM func('e2e::rel_persons__Relation_1_') WHERE id = 1",
     "generatedSql" : null,
     "generatedLambda" : null,
-    "error" : "ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/execution/execute, status=500): PureAssertFailException: Assert failure at (resource:/core_relational/relational/pureToSQLQuery/pureToSQLQuery.pure line:9869 column:4), \"Left multiplicity error. Please use 'exists' instead of '==' in the expression: [1, 2, 3] == [1, 2, 3]\"",
+    "error" : "ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/execution/execute, status=500): PureAssertFailException: Assert failure at (resource:/core_relational/relational/pureToSQLQuery/pureToSQLQuery.pure line:9972 column:4), \"Left multiplicity error. Please use 'exists' instead of '==' in the expression: [1, 2, 3] == [1, 2, 3]\"",
     "diffs" : null
   }, {
     "id" : "array_neq",
@@ -21044,7 +21044,7 @@
     "rewrittenSql" : "SELECT ARRAY[1, 2, 3] <> ARRAY[4, 5, 6] AS result FROM func('e2e::rel_persons__Relation_1_') WHERE id = 1",
     "generatedSql" : null,
     "generatedLambda" : null,
-    "error" : "ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/execution/execute, status=500): PureAssertFailException: Assert failure at (resource:/core_relational/relational/pureToSQLQuery/pureToSQLQuery.pure line:9869 column:4), \"Left multiplicity error. Please use 'exists' instead of '==' in the expression: [1, 2, 3] == [4, 5, 6]\"",
+    "error" : "ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/execution/execute, status=500): PureAssertFailException: Assert failure at (resource:/core_relational/relational/pureToSQLQuery/pureToSQLQuery.pure line:9972 column:4), \"Left multiplicity error. Please use 'exists' instead of '==' in the expression: [1, 2, 3] == [4, 5, 6]\"",
     "diffs" : null
   }, {
     "id" : "array_lt",
@@ -33595,7 +33595,7 @@
     "rewrittenSql" : "WITH order_totals AS (SELECT person_id, SUM(amount) AS total_orders FROM func('e2e::tds_orders') GROUP BY person_id) SELECT p.name, COALESCE(o.total_orders, 0) AS total FROM func('e2e::tds_persons') p LEFT JOIN order_totals o ON p.id = o.person_id ORDER BY 1",
     "generatedSql" : null,
     "generatedLambda" : null,
-    "error" : "Execution error at (resource:/core_relational/relational/pureToSQLQuery/pureToSQLQuery.pure line:8444 column:36), \"Cast exception: SelectSQLQuery cannot be cast to TdsSelectSqlQuery\"",
+    "error" : "Execution error at (resource:/core_relational/relational/pureToSQLQuery/pureToSQLQuery.pure line:8536 column:36), \"Cast exception: SelectSQLQuery cannot be cast to TdsSelectSqlQuery\"",
     "diffs" : null
   }, {
     "id" : "cte_in_join",
@@ -33617,7 +33617,7 @@
     "rewrittenSql" : "WITH dept_avg AS (SELECT dept_id, AVG(salary) AS avg_sal FROM func('e2e::tds_persons') WHERE salary IS NOT NULL GROUP BY dept_id) SELECT d.name, COALESCE(da.avg_sal, 0) AS avg_salary FROM func('e2e::tds_departments') d LEFT JOIN dept_avg da ON d.id = da.dept_id ORDER BY 1",
     "generatedSql" : null,
     "generatedLambda" : null,
-    "error" : "Execution error at (resource:/core_relational/relational/pureToSQLQuery/pureToSQLQuery.pure line:8444 column:36), \"Cast exception: SelectSQLQuery cannot be cast to TdsSelectSqlQuery\"",
+    "error" : "Execution error at (resource:/core_relational/relational/pureToSQLQuery/pureToSQLQuery.pure line:8536 column:36), \"Cast exception: SelectSQLQuery cannot be cast to TdsSelectSqlQuery\"",
     "diffs" : null
   }, {
     "id" : "cte_in_join_dept",
@@ -34134,7 +34134,7 @@
     "rewrittenSql" : "SELECT s.n, s.s FROM (SELECT name, salary FROM func('e2e::tds_persons')) s(n, s) WHERE s.s IS NOT NULL ORDER BY 1",
     "generatedSql" : null,
     "generatedLambda" : null,
-    "error" : "Execution error at (resource:/core_external_query_sql/binding/fromPure/fromPure.pure line:4418 column:28), \"Cannot cast a collection of size 0 to multiplicity [1]\"",
+    "error" : "Execution error at (resource:/core_external_query_sql/binding/fromPure/fromPure.pure line:4420 column:28), \"Cannot cast a collection of size 0 to multiplicity [1]\"",
     "diffs" : null
   }, {
     "id" : "alias_subquery_column_list",
@@ -34332,7 +34332,7 @@
     "rewrittenSql" : "SELECT g.val FROM GENERATE_SERIES(1, 5) AS g(val) ORDER BY 1",
     "generatedSql" : null,
     "generatedLambda" : null,
-    "error" : "ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/execution/execute, status=500): PureAssertFailException: Assert failure at (resource:/core_external_language_java/generation/expressionGeneration.pure line:330 column:10), \"eval_Function_1__V_m_ is prohibited!\"",
+    "error" : "ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/execution/execute, status=500): PureAssertFailException: Assert failure at (resource:/core_external_language_java/generation/expressionGeneration.pure line:336 column:10), \"eval_Function_1__V_m_ is prohibited!\"",
     "diffs" : null
   }, {
     "id" : "lateral_function_cross_join",
@@ -34519,7 +34519,7 @@
     "rewrittenSql" : "SELECT p.name, u.val FROM func('e2e::rel_persons__Relation_1_') p CROSS JOIN LATERAL UNNEST(CASE WHEN p.dept_id = 1 THEN ARRAY[1, 2] ELSE ARRAY[3, 4] END) AS u(val) WHERE p.id <= 3 ORDER BY 1, 2",
     "generatedSql" : null,
     "generatedLambda" : null,
-    "error" : "ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/execution/execute, status=500): PureAssertFailException: Assert failure at (resource:/core_relational/relational/sqlQueryToString/dbExtension.pure line:1301 column:4), \"if() takes exactly 3 parameters (condition, then, else), was called with 5 instead\"",
+    "error" : "ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/execution/execute, status=500): PureAssertFailException: Assert failure at (resource:/core_relational/relational/sqlQueryToString/dbExtension.pure line:1318 column:4), \"if() takes exactly 3 parameters (condition, then, else), was called with 5 instead\"",
     "diffs" : null
   }, {
     "id" : "lateral_unnest_left_join",
@@ -34662,7 +34662,7 @@
     "rewrittenSql" : "SELECT p.name, COUNT(*) AS cnt FROM func('e2e::rel_persons') p CROSS JOIN LATERAL UNNEST(ARRAY[1, 2, 3]) AS u(val) WHERE p.id <= 2 GROUP BY p.name ORDER BY 1",
     "generatedSql" : null,
     "generatedLambda" : null,
-    "error" : "Execution error at (resource:/core_relational/relational/pureToSQLQuery/pureToSQLQuery.pure line:7952 column:21), \"Cast exception: ClassInstanceHolder cannot be cast to SelectWithCursor\"",
+    "error" : "Execution error at (resource:/core_relational/relational/pureToSQLQuery/pureToSQLQuery.pure line:8044 column:21), \"Cast exception: ClassInstanceHolder cannot be cast to SelectWithCursor\"",
     "diffs" : null
   }, {
     "id" : "lateral_unnest_aggregate_sum",
@@ -34981,7 +34981,7 @@
     "rewrittenSql" : "SELECT p.name, u.val FROM func('e2e::rel_persons') p CROSS JOIN LATERAL UNNEST(STRING_TO_ARRAY('a,b,c', ',')) AS u(val) WHERE p.id = 1 ORDER BY 2",
     "generatedSql" : null,
     "generatedLambda" : null,
-    "error" : "Execution error at (resource:/core_relational/relational/pureToSQLQuery/pureToSQLQuery.pure line:7952 column:21), \"Cast exception: ClassInstanceHolder cannot be cast to SelectWithCursor\"",
+    "error" : "Execution error at (resource:/core_relational/relational/pureToSQLQuery/pureToSQLQuery.pure line:8044 column:21), \"Cast exception: ClassInstanceHolder cannot be cast to SelectWithCursor\"",
     "diffs" : null
   }, {
     "id" : "lateral_unnest_string_to_array",
@@ -35058,7 +35058,7 @@
     "rewrittenSql" : "SELECT u.val FROM UNNEST(STRING_TO_ARRAY('one|two|three|four', '|')) AS u(val) ORDER BY 1",
     "generatedSql" : null,
     "generatedLambda" : null,
-    "error" : "ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/execution/execute, status=500): PureAssertFailException: Assert failure at (resource:/core_external_language_java/generation/expressionGeneration.pure line:330 column:10), \"eval_Function_1__V_m_ is prohibited!\"",
+    "error" : "ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/execution/execute, status=500): PureAssertFailException: Assert failure at (resource:/core_external_language_java/generation/expressionGeneration.pure line:336 column:10), \"eval_Function_1__V_m_ is prohibited!\"",
     "diffs" : null
   }, {
     "id" : "lateral_unqualified_correlated_column",
@@ -38292,7 +38292,7 @@
     "rewrittenSql" : "SELECT name, salary, SUM(salary) OVER (ORDER BY name ROWS BETWEEN UNBOUNDED PRECEDING AND CURRENT ROW) AS running_total FROM func('e2e::rel_persons') WHERE salary IS NOT NULL ORDER BY 1",
     "generatedSql" : null,
     "generatedLambda" : null,
-    "error" : "Cannot invoke \"Object.getClass()\" because \"resO\" is null",
+    "error" : "A column specification list (~[...]) must contain at least one column",
     "diffs" : null
   }, {
     "id" : "frame_rows_unbounded_current",
@@ -38303,7 +38303,7 @@
     "rewrittenSql" : "SELECT name, salary, SUM(salary) OVER (ORDER BY name ROWS BETWEEN UNBOUNDED PRECEDING AND CURRENT ROW) AS running_total FROM func('e2e::rel_persons__Relation_1_') WHERE salary IS NOT NULL ORDER BY 1",
     "generatedSql" : null,
     "generatedLambda" : null,
-    "error" : "ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/compilation/lambdaRelationType, status=400): Cannot invoke \"Object.getClass()\" because \"resO\" is null",
+    "error" : "ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/compilation/lambdaRelationType, status=400): A column specification list (~[...]) must contain at least one column",
     "diffs" : null
   }, {
     "id" : "frame_rows_unbounded_current_avg",
@@ -38325,7 +38325,7 @@
     "rewrittenSql" : "SELECT name, salary, AVG(salary) OVER (ORDER BY name ROWS BETWEEN UNBOUNDED PRECEDING AND CURRENT ROW) AS running_avg FROM func('e2e::rel_persons') WHERE salary IS NOT NULL ORDER BY 1",
     "generatedSql" : null,
     "generatedLambda" : null,
-    "error" : "Cannot invoke \"Object.getClass()\" because \"resO\" is null",
+    "error" : "A column specification list (~[...]) must contain at least one column",
     "diffs" : null
   }, {
     "id" : "frame_rows_unbounded_current_avg",
@@ -38336,7 +38336,7 @@
     "rewrittenSql" : "SELECT name, salary, AVG(salary) OVER (ORDER BY name ROWS BETWEEN UNBOUNDED PRECEDING AND CURRENT ROW) AS running_avg FROM func('e2e::rel_persons__Relation_1_') WHERE salary IS NOT NULL ORDER BY 1",
     "generatedSql" : null,
     "generatedLambda" : null,
-    "error" : "ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/compilation/lambdaRelationType, status=400): Cannot invoke \"Object.getClass()\" because \"resO\" is null",
+    "error" : "ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/compilation/lambdaRelationType, status=400): A column specification list (~[...]) must contain at least one column",
     "diffs" : null
   }, {
     "id" : "frame_rows_whole_partition",
@@ -38358,7 +38358,7 @@
     "rewrittenSql" : "SELECT name, salary, SUM(salary) OVER (ORDER BY name ROWS BETWEEN UNBOUNDED PRECEDING AND UNBOUNDED FOLLOWING) AS total FROM func('e2e::rel_persons') WHERE salary IS NOT NULL ORDER BY 1",
     "generatedSql" : null,
     "generatedLambda" : null,
-    "error" : "Cannot invoke \"Object.getClass()\" because \"resO\" is null",
+    "error" : "A column specification list (~[...]) must contain at least one column",
     "diffs" : null
   }, {
     "id" : "frame_rows_whole_partition",
@@ -38369,7 +38369,7 @@
     "rewrittenSql" : "SELECT name, salary, SUM(salary) OVER (ORDER BY name ROWS BETWEEN UNBOUNDED PRECEDING AND UNBOUNDED FOLLOWING) AS total FROM func('e2e::rel_persons__Relation_1_') WHERE salary IS NOT NULL ORDER BY 1",
     "generatedSql" : null,
     "generatedLambda" : null,
-    "error" : "ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/compilation/lambdaRelationType, status=400): Cannot invoke \"Object.getClass()\" because \"resO\" is null",
+    "error" : "ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/compilation/lambdaRelationType, status=400): A column specification list (~[...]) must contain at least one column",
     "diffs" : null
   }, {
     "id" : "frame_rows_sliding_3",
@@ -38391,7 +38391,7 @@
     "rewrittenSql" : "SELECT name, salary, AVG(salary) OVER (ORDER BY name ROWS BETWEEN 1 PRECEDING AND 1 FOLLOWING) AS moving_avg FROM func('e2e::rel_persons') WHERE salary IS NOT NULL ORDER BY 1",
     "generatedSql" : null,
     "generatedLambda" : null,
-    "error" : "Cannot invoke \"Object.getClass()\" because \"resO\" is null",
+    "error" : "A column specification list (~[...]) must contain at least one column",
     "diffs" : null
   }, {
     "id" : "frame_rows_sliding_3",
@@ -38402,7 +38402,7 @@
     "rewrittenSql" : "SELECT name, salary, AVG(salary) OVER (ORDER BY name ROWS BETWEEN 1 PRECEDING AND 1 FOLLOWING) AS moving_avg FROM func('e2e::rel_persons__Relation_1_') WHERE salary IS NOT NULL ORDER BY 1",
     "generatedSql" : null,
     "generatedLambda" : null,
-    "error" : "ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/compilation/lambdaRelationType, status=400): Cannot invoke \"Object.getClass()\" because \"resO\" is null",
+    "error" : "ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/compilation/lambdaRelationType, status=400): A column specification list (~[...]) must contain at least one column",
     "diffs" : null
   }, {
     "id" : "frame_rows_lookback_2",
@@ -38424,7 +38424,7 @@
     "rewrittenSql" : "SELECT name, salary, SUM(salary) OVER (ORDER BY name ROWS BETWEEN 2 PRECEDING AND CURRENT ROW) AS sum_3 FROM func('e2e::rel_persons') WHERE salary IS NOT NULL ORDER BY 1",
     "generatedSql" : null,
     "generatedLambda" : null,
-    "error" : "Cannot invoke \"Object.getClass()\" because \"resO\" is null",
+    "error" : "A column specification list (~[...]) must contain at least one column",
     "diffs" : null
   }, {
     "id" : "frame_rows_lookback_2",
@@ -38435,7 +38435,7 @@
     "rewrittenSql" : "SELECT name, salary, SUM(salary) OVER (ORDER BY name ROWS BETWEEN 2 PRECEDING AND CURRENT ROW) AS sum_3 FROM func('e2e::rel_persons__Relation_1_') WHERE salary IS NOT NULL ORDER BY 1",
     "generatedSql" : null,
     "generatedLambda" : null,
-    "error" : "ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/compilation/lambdaRelationType, status=400): Cannot invoke \"Object.getClass()\" because \"resO\" is null",
+    "error" : "ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/compilation/lambdaRelationType, status=400): A column specification list (~[...]) must contain at least one column",
     "diffs" : null
   }, {
     "id" : "frame_rows_current_to_end",
@@ -38457,7 +38457,7 @@
     "rewrittenSql" : "SELECT name, salary, COUNT(*) OVER (ORDER BY name ROWS BETWEEN CURRENT ROW AND UNBOUNDED FOLLOWING) AS remaining FROM func('e2e::rel_persons') WHERE salary IS NOT NULL ORDER BY 1",
     "generatedSql" : null,
     "generatedLambda" : null,
-    "error" : "Cannot invoke \"Object.getClass()\" because \"resO\" is null",
+    "error" : "A column specification list (~[...]) must contain at least one column",
     "diffs" : null
   }, {
     "id" : "frame_rows_current_to_end",
@@ -38468,7 +38468,7 @@
     "rewrittenSql" : "SELECT name, salary, COUNT(*) OVER (ORDER BY name ROWS BETWEEN CURRENT ROW AND UNBOUNDED FOLLOWING) AS remaining FROM func('e2e::rel_persons__Relation_1_') WHERE salary IS NOT NULL ORDER BY 1",
     "generatedSql" : null,
     "generatedLambda" : null,
-    "error" : "ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/compilation/lambdaRelationType, status=400): Cannot invoke \"Object.getClass()\" because \"resO\" is null",
+    "error" : "ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/compilation/lambdaRelationType, status=400): A column specification list (~[...]) must contain at least one column",
     "diffs" : null
   }, {
     "id" : "frame_range_default",
@@ -38501,7 +38501,7 @@
     "rewrittenSql" : "SELECT name, salary, SUM(salary) OVER w AS run_sum, AVG(salary) OVER w AS run_avg, COUNT(*) OVER w AS run_cnt, MIN(salary) OVER w AS run_min, MAX(salary) OVER w AS run_max FROM func('e2e::rel_persons') WHERE salary IS NOT NULL WINDOW w AS (ORDER BY name ROWS BETWEEN UNBOUNDED PRECEDING AND CURRENT ROW) ORDER BY 1",
     "generatedSql" : null,
     "generatedLambda" : null,
-    "error" : "",
+    "error" : "A column specification list (~[...]) must contain at least one column",
     "diffs" : null
   }, {
     "id" : "frame_multi_agg",
@@ -38512,7 +38512,7 @@
     "rewrittenSql" : "SELECT name, salary, SUM(salary) OVER w AS run_sum, AVG(salary) OVER w AS run_avg, COUNT(*) OVER w AS run_cnt, MIN(salary) OVER w AS run_min, MAX(salary) OVER w AS run_max FROM func('e2e::rel_persons__Relation_1_') WHERE salary IS NOT NULL WINDOW w AS (ORDER BY name ROWS BETWEEN UNBOUNDED PRECEDING AND CURRENT ROW) ORDER BY 1",
     "generatedSql" : null,
     "generatedLambda" : null,
-    "error" : "ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/compilation/lambdaRelationType, status=400): null",
+    "error" : "ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/compilation/lambdaRelationType, status=400): A column specification list (~[...]) must contain at least one column",
     "diffs" : null
   }, {
     "id" : "frame_rows_lookback_only",
@@ -38534,7 +38534,7 @@
     "rewrittenSql" : "SELECT name, salary, SUM(salary) OVER (ORDER BY name ROWS BETWEEN 2 PRECEDING AND 1 PRECEDING) AS prev_2 FROM func('e2e::rel_persons') WHERE salary IS NOT NULL ORDER BY 1",
     "generatedSql" : null,
     "generatedLambda" : null,
-    "error" : "",
+    "error" : "A column specification list (~[...]) must contain at least one column",
     "diffs" : null
   }, {
     "id" : "frame_rows_lookback_only",
@@ -38545,7 +38545,7 @@
     "rewrittenSql" : "SELECT name, salary, SUM(salary) OVER (ORDER BY name ROWS BETWEEN 2 PRECEDING AND 1 PRECEDING) AS prev_2 FROM func('e2e::rel_persons__Relation_1_') WHERE salary IS NOT NULL ORDER BY 1",
     "generatedSql" : null,
     "generatedLambda" : null,
-    "error" : "ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/compilation/lambdaRelationType, status=400): null",
+    "error" : "ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/compilation/lambdaRelationType, status=400): A column specification list (~[...]) must contain at least one column",
     "diffs" : null
   }, {
     "id" : "frame_rows_lookahead",
@@ -38567,7 +38567,7 @@
     "rewrittenSql" : "SELECT name, salary, SUM(salary) OVER (ORDER BY name ROWS BETWEEN 1 FOLLOWING AND 2 FOLLOWING) AS next_2 FROM func('e2e::rel_persons') WHERE salary IS NOT NULL ORDER BY 1",
     "generatedSql" : null,
     "generatedLambda" : null,
-    "error" : "",
+    "error" : "A column specification list (~[...]) must contain at least one column",
     "diffs" : null
   }, {
     "id" : "frame_rows_lookahead",
@@ -38578,7 +38578,7 @@
     "rewrittenSql" : "SELECT name, salary, SUM(salary) OVER (ORDER BY name ROWS BETWEEN 1 FOLLOWING AND 2 FOLLOWING) AS next_2 FROM func('e2e::rel_persons__Relation_1_') WHERE salary IS NOT NULL ORDER BY 1",
     "generatedSql" : null,
     "generatedLambda" : null,
-    "error" : "ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/compilation/lambdaRelationType, status=400): null",
+    "error" : "ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/compilation/lambdaRelationType, status=400): A column specification list (~[...]) must contain at least one column",
     "diffs" : null
   }, {
     "id" : "frame_range_partition",
@@ -38611,7 +38611,7 @@
     "rewrittenSql" : "SELECT name, salary, SUM(salary) OVER (ORDER BY name ROWS BETWEEN CURRENT ROW AND CURRENT ROW) AS self_only FROM func('e2e::rel_persons') WHERE salary IS NOT NULL ORDER BY 1",
     "generatedSql" : null,
     "generatedLambda" : null,
-    "error" : "",
+    "error" : "A column specification list (~[...]) must contain at least one column",
     "diffs" : null
   }, {
     "id" : "frame_rows_current_only",
@@ -38622,7 +38622,7 @@
     "rewrittenSql" : "SELECT name, salary, SUM(salary) OVER (ORDER BY name ROWS BETWEEN CURRENT ROW AND CURRENT ROW) AS self_only FROM func('e2e::rel_persons__Relation_1_') WHERE salary IS NOT NULL ORDER BY 1",
     "generatedSql" : null,
     "generatedLambda" : null,
-    "error" : "ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/compilation/lambdaRelationType, status=400): null",
+    "error" : "ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/compilation/lambdaRelationType, status=400): A column specification list (~[...]) must contain at least one column",
     "diffs" : null
   }, {
     "id" : "frame_rows_wide_sliding",
@@ -38644,7 +38644,7 @@
     "rewrittenSql" : "SELECT name, salary, AVG(salary) OVER (ORDER BY name ROWS BETWEEN 3 PRECEDING AND 3 FOLLOWING) AS wide_avg FROM func('e2e::rel_persons') WHERE salary IS NOT NULL ORDER BY 1",
     "generatedSql" : null,
     "generatedLambda" : null,
-    "error" : "",
+    "error" : "A column specification list (~[...]) must contain at least one column",
     "diffs" : null
   }, {
     "id" : "frame_rows_wide_sliding",
@@ -38655,7 +38655,7 @@
     "rewrittenSql" : "SELECT name, salary, AVG(salary) OVER (ORDER BY name ROWS BETWEEN 3 PRECEDING AND 3 FOLLOWING) AS wide_avg FROM func('e2e::rel_persons__Relation_1_') WHERE salary IS NOT NULL ORDER BY 1",
     "generatedSql" : null,
     "generatedLambda" : null,
-    "error" : "ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/compilation/lambdaRelationType, status=400): null",
+    "error" : "ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/compilation/lambdaRelationType, status=400): A column specification list (~[...]) must contain at least one column",
     "diffs" : null
   }, {
     "id" : "window_order_multi",
@@ -39051,7 +39051,7 @@
     "rewrittenSql" : "SELECT name, salary, AVG(salary) OVER w AS moving_avg FROM func('e2e::rel_persons') WHERE salary IS NOT NULL WINDOW w AS (ORDER BY name ROWS BETWEEN 1 PRECEDING AND 1 FOLLOWING) ORDER BY 1",
     "generatedSql" : null,
     "generatedLambda" : null,
-    "error" : "",
+    "error" : "A column specification list (~[...]) must contain at least one column",
     "diffs" : null
   }, {
     "id" : "named_window_with_frame",
@@ -39062,7 +39062,7 @@
     "rewrittenSql" : "SELECT name, salary, AVG(salary) OVER w AS moving_avg FROM func('e2e::rel_persons__Relation_1_') WHERE salary IS NOT NULL WINDOW w AS (ORDER BY name ROWS BETWEEN 1 PRECEDING AND 1 FOLLOWING) ORDER BY 1",
     "generatedSql" : null,
     "generatedLambda" : null,
-    "error" : "ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/compilation/lambdaRelationType, status=400): null",
+    "error" : "ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/compilation/lambdaRelationType, status=400): A column specification list (~[...]) must contain at least one column",
     "diffs" : null
   }, {
     "id" : "named_window_partition_frame",
@@ -39095,7 +39095,7 @@
     "rewrittenSql" : "SELECT name, salary, MIN(salary) OVER w AS run_min, MAX(salary) OVER w AS run_max, COUNT(*) OVER w AS run_cnt FROM func('e2e::rel_persons') WHERE salary IS NOT NULL WINDOW w AS (ORDER BY name ROWS BETWEEN UNBOUNDED PRECEDING AND CURRENT ROW) ORDER BY 1",
     "generatedSql" : null,
     "generatedLambda" : null,
-    "error" : "",
+    "error" : "A column specification list (~[...]) must contain at least one column",
     "diffs" : null
   }, {
     "id" : "named_window_multi_agg",
@@ -39106,7 +39106,7 @@
     "rewrittenSql" : "SELECT name, salary, MIN(salary) OVER w AS run_min, MAX(salary) OVER w AS run_max, COUNT(*) OVER w AS run_cnt FROM func('e2e::rel_persons__Relation_1_') WHERE salary IS NOT NULL WINDOW w AS (ORDER BY name ROWS BETWEEN UNBOUNDED PRECEDING AND CURRENT ROW) ORDER BY 1",
     "generatedSql" : null,
     "generatedLambda" : null,
-    "error" : "ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/compilation/lambdaRelationType, status=400): null",
+    "error" : "ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/compilation/lambdaRelationType, status=400): A column specification list (~[...]) must contain at least one column",
     "diffs" : null
   }, {
     "id" : "named_window_lag_lead",
@@ -39447,7 +39447,7 @@
     "rewrittenSql" : "SELECT name, salary, SUM(CASE WHEN salary > 60000 THEN salary ELSE 0 END) OVER (ORDER BY name ROWS BETWEEN UNBOUNDED PRECEDING AND CURRENT ROW) AS high_earner_running FROM func('e2e::rel_persons') WHERE salary IS NOT NULL ORDER BY 1",
     "generatedSql" : null,
     "generatedLambda" : null,
-    "error" : "",
+    "error" : "A column specification list (~[...]) must contain at least one column",
     "diffs" : null
   }, {
     "id" : "stress_running_case",
@@ -39458,7 +39458,7 @@
     "rewrittenSql" : "SELECT name, salary, SUM(CASE WHEN salary > 60000 THEN salary ELSE 0 END) OVER (ORDER BY name ROWS BETWEEN UNBOUNDED PRECEDING AND CURRENT ROW) AS high_earner_running FROM func('e2e::rel_persons__Relation_1_') WHERE salary IS NOT NULL ORDER BY 1",
     "generatedSql" : null,
     "generatedLambda" : null,
-    "error" : "ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/compilation/lambdaRelationType, status=400): null",
+    "error" : "ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/compilation/lambdaRelationType, status=400): A column specification list (~[...]) must contain at least one column",
     "diffs" : null
   }, {
     "id" : "stress_multi_agg_join",
@@ -39480,7 +39480,7 @@
     "rewrittenSql" : "SELECT name, salary, ROUND(CAST(rn AS NUMERIC) / cnt * 100, 1) AS percentile FROM (SELECT name, salary, ROW_NUMBER() OVER (ORDER BY salary) AS rn, COUNT(*) OVER () AS cnt FROM func('e2e::tds_persons') WHERE salary IS NOT NULL) sub ORDER BY 1",
     "generatedSql" : null,
     "generatedLambda" : null,
-    "error" : "Execution error at (resource:/core_external_query_sql/binding/fromPure/fromPure.pure line:1733 column:36), \"Match failure: null\"",
+    "error" : "Execution error at (resource:/core_external_query_sql/binding/fromPure/fromPure.pure line:1735 column:36), \"Match failure: null\"",
     "diffs" : null
   }, {
     "id" : "stress_percentile_sim",

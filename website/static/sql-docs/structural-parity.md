@@ -2305,7 +2305,7 @@ SELECT s.n, s.s FROM (SELECT name, salary FROM func('e2e::tds_persons')) s(n, s)
 ```
 
 **Error:**
-> Execution error at (resource:/core_external_query_sql/binding/fromPure/fromPure.pure line:4418 column:28), "Cannot cast a collection of size 0 to multiplicity [1]"
+> Execution error at (resource:/core_external_query_sql/binding/fromPure/fromPure.pure line:4420 column:28), "Cannot cast a collection of size 0 to multiplicity [1]"
 
 📗 **Relation Path**
 
@@ -2375,7 +2375,7 @@ SELECT g.val FROM GENERATE_SERIES(1, 5) AS g(val) ORDER BY 1
 ```
 
 **Error:**
-> ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/execution/execute, status=500): PureAssertFailException: Assert failure at (resource:/core_external_language_java/generation/expressionGeneration.pure line:330 column:10), "eval_Function_1__V_m_ is prohibited!"
+> ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/execution/execute, status=500): PureAssertFailException: Assert failure at (resource:/core_external_language_java/generation/expressionGeneration.pure line:336 column:10), "eval_Function_1__V_m_ is prohibited!"
 
 
 <br>
@@ -2500,7 +2500,7 @@ SELECT p.name, u.val FROM func('e2e::rel_persons__Relation_1_') p CROSS JOIN LAT
 ```
 
 **Error:**
-> ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/execution/execute, status=500): PureAssertFailException: Assert failure at (resource:/core_relational/relational/sqlQueryToString/dbExtension.pure line:1301 column:4), "if() takes exactly 3 parameters (condition, then, else), was called with 5 instead"
+> ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/execution/execute, status=500): PureAssertFailException: Assert failure at (resource:/core_relational/relational/sqlQueryToString/dbExtension.pure line:1318 column:4), "if() takes exactly 3 parameters (condition, then, else), was called with 5 instead"
 
 
 <br>
@@ -2670,7 +2670,7 @@ SELECT u.val FROM UNNEST(STRING_TO_ARRAY('one|two|three|four', '|')) AS u(val) O
 ```
 
 **Error:**
-> ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/execution/execute, status=500): PureAssertFailException: Assert failure at (resource:/core_external_language_java/generation/expressionGeneration.pure line:330 column:10), "eval_Function_1__V_m_ is prohibited!"
+> ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/execution/execute, status=500): PureAssertFailException: Assert failure at (resource:/core_external_language_java/generation/expressionGeneration.pure line:336 column:10), "eval_Function_1__V_m_ is prohibited!"
 
 
 <br>
@@ -3792,7 +3792,7 @@ SELECT name, salary, SUM(salary) OVER (ORDER BY name ROWS BETWEEN UNBOUNDED PREC
 ```
 
 **Error:**
-> Cannot invoke "Object.getClass()" because "resO" is null
+> A column specification list (~[...]) must contain at least one column
 
 📙 **Grammar Path**
 
@@ -3807,7 +3807,7 @@ SELECT name, salary, SUM(salary) OVER (ORDER BY name ROWS BETWEEN UNBOUNDED PREC
 ```
 
 **Error:**
-> ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/compilation/lambdaRelationType, status=400): Cannot invoke "Object.getClass()" because "resO" is null
+> ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/compilation/lambdaRelationType, status=400): A column specification list (~[...]) must contain at least one column
 
 
 <br>
@@ -3827,7 +3827,7 @@ SELECT name, salary, AVG(salary) OVER (ORDER BY name ROWS BETWEEN UNBOUNDED PREC
 ```
 
 **Error:**
-> Cannot invoke "Object.getClass()" because "resO" is null
+> A column specification list (~[...]) must contain at least one column
 
 📙 **Grammar Path**
 
@@ -3842,7 +3842,7 @@ SELECT name, salary, AVG(salary) OVER (ORDER BY name ROWS BETWEEN UNBOUNDED PREC
 ```
 
 **Error:**
-> ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/compilation/lambdaRelationType, status=400): Cannot invoke "Object.getClass()" because "resO" is null
+> ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/compilation/lambdaRelationType, status=400): A column specification list (~[...]) must contain at least one column
 
 
 <br>
@@ -3862,7 +3862,7 @@ SELECT name, salary, SUM(salary) OVER (ORDER BY name ROWS BETWEEN UNBOUNDED PREC
 ```
 
 **Error:**
-> Cannot invoke "Object.getClass()" because "resO" is null
+> A column specification list (~[...]) must contain at least one column
 
 📙 **Grammar Path**
 
@@ -3877,7 +3877,7 @@ SELECT name, salary, SUM(salary) OVER (ORDER BY name ROWS BETWEEN UNBOUNDED PREC
 ```
 
 **Error:**
-> ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/compilation/lambdaRelationType, status=400): Cannot invoke "Object.getClass()" because "resO" is null
+> ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/compilation/lambdaRelationType, status=400): A column specification list (~[...]) must contain at least one column
 
 
 <br>
@@ -3897,7 +3897,7 @@ SELECT name, salary, AVG(salary) OVER (ORDER BY name ROWS BETWEEN 1 PRECEDING AN
 ```
 
 **Error:**
-> Cannot invoke "Object.getClass()" because "resO" is null
+> A column specification list (~[...]) must contain at least one column
 
 📙 **Grammar Path**
 
@@ -3912,7 +3912,7 @@ SELECT name, salary, AVG(salary) OVER (ORDER BY name ROWS BETWEEN 1 PRECEDING AN
 ```
 
 **Error:**
-> ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/compilation/lambdaRelationType, status=400): Cannot invoke "Object.getClass()" because "resO" is null
+> ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/compilation/lambdaRelationType, status=400): A column specification list (~[...]) must contain at least one column
 
 
 <br>
@@ -3932,7 +3932,7 @@ SELECT name, salary, SUM(salary) OVER (ORDER BY name ROWS BETWEEN 2 PRECEDING AN
 ```
 
 **Error:**
-> Cannot invoke "Object.getClass()" because "resO" is null
+> A column specification list (~[...]) must contain at least one column
 
 📙 **Grammar Path**
 
@@ -3947,7 +3947,7 @@ SELECT name, salary, SUM(salary) OVER (ORDER BY name ROWS BETWEEN 2 PRECEDING AN
 ```
 
 **Error:**
-> ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/compilation/lambdaRelationType, status=400): Cannot invoke "Object.getClass()" because "resO" is null
+> ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/compilation/lambdaRelationType, status=400): A column specification list (~[...]) must contain at least one column
 
 
 <br>
@@ -3967,7 +3967,7 @@ SELECT name, salary, COUNT(*) OVER (ORDER BY name ROWS BETWEEN CURRENT ROW AND U
 ```
 
 **Error:**
-> Cannot invoke "Object.getClass()" because "resO" is null
+> A column specification list (~[...]) must contain at least one column
 
 📙 **Grammar Path**
 
@@ -3982,7 +3982,7 @@ SELECT name, salary, COUNT(*) OVER (ORDER BY name ROWS BETWEEN CURRENT ROW AND U
 ```
 
 **Error:**
-> ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/compilation/lambdaRelationType, status=400): Cannot invoke "Object.getClass()" because "resO" is null
+> ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/compilation/lambdaRelationType, status=400): A column specification list (~[...]) must contain at least one column
 
 
 <br>
@@ -4002,7 +4002,7 @@ SELECT name, salary, SUM(salary) OVER w AS run_sum, AVG(salary) OVER w AS run_av
 ```
 
 **Error:**
-> 
+> A column specification list (~[...]) must contain at least one column
 
 📙 **Grammar Path**
 
@@ -4017,7 +4017,7 @@ SELECT name, salary, SUM(salary) OVER w AS run_sum, AVG(salary) OVER w AS run_av
 ```
 
 **Error:**
-> ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/compilation/lambdaRelationType, status=400): null
+> ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/compilation/lambdaRelationType, status=400): A column specification list (~[...]) must contain at least one column
 
 
 <br>
@@ -4037,7 +4037,7 @@ SELECT name, salary, SUM(salary) OVER (ORDER BY name ROWS BETWEEN 2 PRECEDING AN
 ```
 
 **Error:**
-> 
+> A column specification list (~[...]) must contain at least one column
 
 📙 **Grammar Path**
 
@@ -4052,7 +4052,7 @@ SELECT name, salary, SUM(salary) OVER (ORDER BY name ROWS BETWEEN 2 PRECEDING AN
 ```
 
 **Error:**
-> ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/compilation/lambdaRelationType, status=400): null
+> ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/compilation/lambdaRelationType, status=400): A column specification list (~[...]) must contain at least one column
 
 
 <br>
@@ -4072,7 +4072,7 @@ SELECT name, salary, SUM(salary) OVER (ORDER BY name ROWS BETWEEN 1 FOLLOWING AN
 ```
 
 **Error:**
-> 
+> A column specification list (~[...]) must contain at least one column
 
 📙 **Grammar Path**
 
@@ -4087,7 +4087,7 @@ SELECT name, salary, SUM(salary) OVER (ORDER BY name ROWS BETWEEN 1 FOLLOWING AN
 ```
 
 **Error:**
-> ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/compilation/lambdaRelationType, status=400): null
+> ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/compilation/lambdaRelationType, status=400): A column specification list (~[...]) must contain at least one column
 
 
 <br>
@@ -4107,7 +4107,7 @@ SELECT name, salary, SUM(salary) OVER (ORDER BY name ROWS BETWEEN CURRENT ROW AN
 ```
 
 **Error:**
-> 
+> A column specification list (~[...]) must contain at least one column
 
 📙 **Grammar Path**
 
@@ -4122,7 +4122,7 @@ SELECT name, salary, SUM(salary) OVER (ORDER BY name ROWS BETWEEN CURRENT ROW AN
 ```
 
 **Error:**
-> ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/compilation/lambdaRelationType, status=400): null
+> ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/compilation/lambdaRelationType, status=400): A column specification list (~[...]) must contain at least one column
 
 
 <br>
@@ -4142,7 +4142,7 @@ SELECT name, salary, AVG(salary) OVER (ORDER BY name ROWS BETWEEN 3 PRECEDING AN
 ```
 
 **Error:**
-> 
+> A column specification list (~[...]) must contain at least one column
 
 📙 **Grammar Path**
 
@@ -4157,7 +4157,7 @@ SELECT name, salary, AVG(salary) OVER (ORDER BY name ROWS BETWEEN 3 PRECEDING AN
 ```
 
 **Error:**
-> ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/compilation/lambdaRelationType, status=400): null
+> ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/compilation/lambdaRelationType, status=400): A column specification list (~[...]) must contain at least one column
 
 
 <br>
@@ -4177,7 +4177,7 @@ SELECT name, salary, AVG(salary) OVER w AS moving_avg FROM func('e2e::rel_person
 ```
 
 **Error:**
-> 
+> A column specification list (~[...]) must contain at least one column
 
 📙 **Grammar Path**
 
@@ -4192,7 +4192,7 @@ SELECT name, salary, AVG(salary) OVER w AS moving_avg FROM func('e2e::rel_person
 ```
 
 **Error:**
-> ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/compilation/lambdaRelationType, status=400): null
+> ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/compilation/lambdaRelationType, status=400): A column specification list (~[...]) must contain at least one column
 
 
 <br>
@@ -4212,7 +4212,7 @@ SELECT name, salary, MIN(salary) OVER w AS run_min, MAX(salary) OVER w AS run_ma
 ```
 
 **Error:**
-> 
+> A column specification list (~[...]) must contain at least one column
 
 📙 **Grammar Path**
 
@@ -4227,7 +4227,7 @@ SELECT name, salary, MIN(salary) OVER w AS run_min, MAX(salary) OVER w AS run_ma
 ```
 
 **Error:**
-> ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/compilation/lambdaRelationType, status=400): null
+> ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/compilation/lambdaRelationType, status=400): A column specification list (~[...]) must contain at least one column
 
 
 <br>
@@ -4430,7 +4430,7 @@ SELECT name, salary, SUM(CASE WHEN salary > 60000 THEN salary ELSE 0 END) OVER (
 ```
 
 **Error:**
-> 
+> A column specification list (~[...]) must contain at least one column
 
 📙 **Grammar Path**
 
@@ -4445,7 +4445,7 @@ SELECT name, salary, SUM(CASE WHEN salary > 60000 THEN salary ELSE 0 END) OVER (
 ```
 
 **Error:**
-> ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/compilation/lambdaRelationType, status=400): null
+> ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/compilation/lambdaRelationType, status=400): A column specification list (~[...]) must contain at least one column
 
 
 <br>
@@ -4485,7 +4485,7 @@ SELECT name, salary, ROUND(CAST(rn AS NUMERIC) / cnt * 100, 1) AS percentile FRO
 ```
 
 **Error:**
-> Execution error at (resource:/core_external_query_sql/binding/fromPure/fromPure.pure line:1733 column:36), "Match failure: null"
+> Execution error at (resource:/core_external_query_sql/binding/fromPure/fromPure.pure line:1735 column:36), "Match failure: null"
 
 📗 **Relation Path**
 
@@ -10713,7 +10713,7 @@ WITH order_totals AS (SELECT person_id, SUM(amount) AS total_orders FROM func('e
 ```
 
 **Error:**
-> Execution error at (resource:/core_relational/relational/pureToSQLQuery/pureToSQLQuery.pure line:8444 column:36), "Cast exception: SelectSQLQuery cannot be cast to TdsSelectSqlQuery"
+> Execution error at (resource:/core_relational/relational/pureToSQLQuery/pureToSQLQuery.pure line:8536 column:36), "Cast exception: SelectSQLQuery cannot be cast to TdsSelectSqlQuery"
 
 
 <br>
@@ -10733,7 +10733,7 @@ WITH dept_avg AS (SELECT dept_id, AVG(salary) AS avg_sal FROM func('e2e::tds_per
 ```
 
 **Error:**
-> Execution error at (resource:/core_relational/relational/pureToSQLQuery/pureToSQLQuery.pure line:8444 column:36), "Cast exception: SelectSQLQuery cannot be cast to TdsSelectSqlQuery"
+> Execution error at (resource:/core_relational/relational/pureToSQLQuery/pureToSQLQuery.pure line:8536 column:36), "Cast exception: SelectSQLQuery cannot be cast to TdsSelectSqlQuery"
 
 
 <br>
@@ -10803,7 +10803,7 @@ SELECT p.name, COUNT(*) AS cnt FROM func('e2e::rel_persons') p CROSS JOIN LATERA
 ```
 
 **Error:**
-> Execution error at (resource:/core_relational/relational/pureToSQLQuery/pureToSQLQuery.pure line:7952 column:21), "Cast exception: ClassInstanceHolder cannot be cast to SelectWithCursor"
+> Execution error at (resource:/core_relational/relational/pureToSQLQuery/pureToSQLQuery.pure line:8044 column:21), "Cast exception: ClassInstanceHolder cannot be cast to SelectWithCursor"
 
 
 <br>
@@ -10823,7 +10823,7 @@ SELECT p.name, u.val FROM func('e2e::rel_persons') p CROSS JOIN LATERAL UNNEST(S
 ```
 
 **Error:**
-> Execution error at (resource:/core_relational/relational/pureToSQLQuery/pureToSQLQuery.pure line:7952 column:21), "Cast exception: ClassInstanceHolder cannot be cast to SelectWithCursor"
+> Execution error at (resource:/core_relational/relational/pureToSQLQuery/pureToSQLQuery.pure line:8044 column:21), "Cast exception: ClassInstanceHolder cannot be cast to SelectWithCursor"
 
 📙 **Grammar Path**
 
