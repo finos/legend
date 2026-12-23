@@ -14802,7 +14802,7 @@ SELECT JSON_BUILD_OBJECT() AS result FROM func('e2e::rel_json_data__Relation_1_'
 ```
 
 **Error:**
-> ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/execution/execute, status=500): PureExecutionException: Execution error at (resource:/core_relational/relational/pureToSQLQuery/pureToSQLQuery.pure line:11692 column:65), "The system is trying to get an element at offset 0 where the collection is of size 0"
+> ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/execution/execute, status=500): PureExecutionException: Execution error at (resource:/core_relational/relational/pureToSQLQuery/pureToSQLQuery.pure line:11707 column:65), "The system is trying to get an element at offset 0 where the collection is of size 0"
 
 
 <br>

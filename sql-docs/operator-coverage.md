@@ -13251,7 +13251,7 @@ SELECT ARRAY[1, 2, 3] <> ARRAY[4, 5, 6] AS result FROM func('e2e::rel_persons__R
 ```
 
 **Error:**
-> ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/execution/execute, status=500): PureAssertFailException: Assert failure at (resource:/core_relational/relational/pureToSQLQuery/pureToSQLQuery.pure line:9972 column:4), "Left multiplicity error. Please use 'exists' instead of '==' in the expression: [1, 2, 3] == [4, 5, 6]"
+> ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/execution/execute, status=500): PureAssertFailException: Assert failure at (resource:/core_relational/relational/pureToSQLQuery/pureToSQLQuery.pure line:9987 column:4), "Left multiplicity error. Please use 'exists' instead of '==' in the expression: [1, 2, 3] == [4, 5, 6]"
 
 
 <br>
@@ -13336,7 +13336,7 @@ SELECT ARRAY[1, 2, 3] = ARRAY[1, 2, 3] AS result FROM func('e2e::rel_persons__Re
 ```
 
 **Error:**
-> ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/execution/execute, status=500): PureAssertFailException: Assert failure at (resource:/core_relational/relational/pureToSQLQuery/pureToSQLQuery.pure line:9972 column:4), "Left multiplicity error. Please use 'exists' instead of '==' in the expression: [1, 2, 3] == [1, 2, 3]"
+> ERROR: java.lang.RuntimeException: java.lang.RuntimeException: Error calling the engine (url=pure/v1/execution/execute, status=500): PureAssertFailException: Assert failure at (resource:/core_relational/relational/pureToSQLQuery/pureToSQLQuery.pure line:9987 column:4), "Left multiplicity error. Please use 'exists' instead of '==' in the expression: [1, 2, 3] == [1, 2, 3]"
 
 
 <br>
