@@ -2,11 +2,11 @@
 {
     "git.branch": "master",
     "git.build.time": "2026-09-02T19:39:51+0000",
-    "git.build.version": "5.7.1-SNAPSHOT",
+    "git.build.version": "5.8.1-SNAPSHOT",
     "git.closest.tag.name": "",
-    "git.commit.id": "38e55ffcb09ba5d6acd89e011076f2f8b48a3875",
-    "git.commit.id.abbrev": "38e55ff",
-    "git.commit.time": "2026-12-24T11:29:45+0000",
+    "git.commit.id": "b959450daa3f0a0c9751fd49c9322dbc265d03be",
+    "git.commit.id.abbrev": "b959450",
+    "git.commit.time": "2026-12-28T15:10:08+0000",
     "git.tags": "",
     "git.total.commit.count": "1"
 }
